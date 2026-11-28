@@ -42,6 +42,14 @@ Phase de test des créneaux (demande de Tom, 26 novembre 2026). Une ligne par re
 
 Note du 27 novembre 2026 : jsDelivr refuse parfois l'adresse au hash court (« Package size exceeded ») ; l'adresse au hash complet du commit passe.
 
+
+Série documentaire « De Jaurès à Mitterrand » (SLICE Qui ?) : à la demande de Tom (28/11/2026), étalée sur plusieurs semaines plutôt qu'un par jour.
+| 2026-12-10 | jeudi | 12:30 | Doc SLICE Qui ? : la Libération, le PCF premier parti de France | 2026-11-28-archive-40-liberation-premier-parti | 6b0b15e268b49fb9cf490128 |
+| 2026-12-17 | jeudi | 18:45 | Doc SLICE Qui ? : Mollet « à l'Est », Cachin « fils de la Révolution » | 2026-11-28-archive-41-cachin-fils-revolution | 6b0b167191ea3b76c9e75541 |
+| 2026-12-25 | vendredi | 12:30 | Doc SLICE Qui ? : images du congrès de Tours (anniversaire, 25/12/1920) | 2026-11-28-archive-44-tours-1920 | 6b0b1672e4ba99768ef5dc54 |
+| 2026-12-29 | mardi | 18:45 | Doc SLICE Qui ? : Tours, les communistes gardent L'Humanité (anniversaire du vote) | 2026-11-28-archive-42-tours-humanite | 6b0b167291ea3b76c9e75544 |
+| 2027-01-06 | mercredi | 12:30 | Doc SLICE Qui ? : le dernier article de Jaurès | 2026-11-28-archive-43-jaures-dernier-article | 6b0b167368b49fb9cf4901e0 |
+
 ## Analyses
 
 (aucune pour l'instant)
