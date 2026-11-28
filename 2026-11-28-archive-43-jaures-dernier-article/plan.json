@@ -1,0 +1,64 @@
+{
+ "source": "/mnt/user-data/uploads/Movies/Roussel/reels/travail/ext-04-jaures.mp4",
+ "transcription": "/home/claude/jaures/transcription.jsonl",
+ "decalage": 294,
+ "sortie": "/home/claude/jaures/r-04-jaures",
+ "accroche": [
+  "QUAND JAURÈS ÉCRIVAIT",
+  "SON *DERNIER ARTICLE*"
+ ],
+ "corrections": [
+  [
+   339.14,
+   "n'écriera",
+   "n'écrira"
+  ]
+ ],
+ "morceaux": [
+  [
+   1.6,
+   5.0,
+   960,
+   540,
+   1040,
+   1.0,
+   1.05
+  ],
+  [
+   7.9,
+   18.8,
+   960,
+   500,
+   1040,
+   1.1,
+   1.16
+  ],
+  [
+   42.5,
+   45.16,
+   1260,
+   560,
+   1000,
+   1.0,
+   1.05
+  ],
+  [
+   45.28,
+   50.56,
+   1000,
+   560,
+   1040,
+   1.1,
+   1.16
+  ],
+  [
+   50.72,
+   55.2,
+   900,
+   560,
+   1040,
+   1.0,
+   1.06
+  ]
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "source": "/mnt/user-data/uploads/Movies/Roussel/reels/travail/ext-05-tours.mp4",
+ "transcription": "/home/claude/jaures/transcription.jsonl",
+ "decalage": 4,
+ "sortie": "/home/claude/jaures/r-05-tours",
+ "accroche": [
+  "QUAND LE PARTI COMMUNISTE",
+  "EST *NÉ* À TOURS"
+ ],
+ "corrections": [
+  [
+   33.4,
+   "partie,",
+   "parti,"
+  ],
+  [
+   37.38,
+   "aux",
+   "au"
+  ],
+  [
+   37.6,
+   "partis",
+   "Parti"
+  ],
+  [
+   37.8,
+   "communistes.",
+   "communiste."
+  ]
+ ],
+ "morceaux": [
+  [
+   1.3,
+   6.7,
+   900,
+   420,
+   760,
+   1.0,
+   1.06
+  ],
+  [
+   17.4,
+   26.24,
+   1000,
+   420,
+   760,
+   1.1,
+   1.16
+  ],
+  [
+   26.24,
+   31.76,
+   1040,
+   520,
+   760,
+   1.0,
+   1.06
+  ],
+  [
+   31.76,
+   34.3,
+   1000,
+   460,
+   760,
+   1.08,
+   1.12
+  ]
+ ]
+}

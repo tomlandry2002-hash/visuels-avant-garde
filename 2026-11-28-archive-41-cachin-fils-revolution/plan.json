@@ -1,0 +1,113 @@
+{
+ "source": "/mnt/user-data/uploads/Movies/Roussel/reels/travail/ext-02-cachin.mp4",
+ "transcription": "/home/claude/jaures/transcription.jsonl",
+ "decalage": 2690.5,
+ "sortie": "/home/claude/jaures/r-02-cachin",
+ "accroche": [
+  "« ILS NE SONT PAS À GAUCHE… »",
+  "QUAND *CACHIN* RÉPONDAIT"
+ ],
+ "corrections": [
+  [
+   2693.2,
+   "Molay,",
+   "Mollet,"
+  ],
+  [
+   2694.2,
+   "déclare,",
+   "déclare :"
+  ],
+  [
+   2697.5,
+   "'est.",
+   "Est."
+  ],
+  [
+   2697.42,
+   "l'est.",
+   "l'Est."
+  ],
+  [
+   2716.44,
+   "le",
+   "de"
+  ],
+  [
+   2716.62,
+   "pensé",
+   "penser"
+  ],
+  [
+   2717.52,
+   "qui",
+   "qu'on"
+  ],
+  [
+   2720.26,
+   "français.",
+   "Français,"
+  ],
+  [
+   2728.96,
+   "revolution",
+   "Révolution"
+  ]
+ ],
+ "morceaux": [
+  [
+   1.5,
+   2.2,
+   1000,
+   540,
+   1040,
+   1.0,
+   1.04
+  ],
+  [
+   2.2,
+   7.3,
+   1060,
+   540,
+   1040,
+   1.1,
+   1.16
+  ],
+  [
+   18.85,
+   27.5,
+   900,
+   520,
+   1040,
+   1.0,
+   1.06
+  ],
+  [
+   27.5,
+   35.8,
+   900,
+   520,
+   1040,
+   1.12,
+   1.18
+  ],
+  [
+   35.8,
+   37.64,
+   1000,
+   540,
+   1040,
+   1.0,
+   1.05
+  ],
+  [
+   37.64,
+   39.2,
+   1000,
+   540,
+   1040,
+   1.08,
+   1.12
+  ]
+ ]
+}

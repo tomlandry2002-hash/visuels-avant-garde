@@ -1,0 +1,135 @@
+{
+ "source": "/mnt/user-data/uploads/Movies/Roussel/reels/travail/ext-03-humanite.mp4",
+ "transcription": "/home/claude/jaures/transcription.jsonl",
+ "decalage": 2300,
+ "sortie": "/home/claude/jaures/r-03-humanite",
+ "accroche": [
+  "QUAND LES COMMUNISTES",
+  "ONT GARDÉ *L'HUMANITÉ*"
+ ],
+ "corrections": [
+  [
+   2304.92,
+   "matin",
+   "Internationale"
+  ],
+  [
+   2305.18,
+   "nationale",
+   ""
+  ],
+  [
+   2305.84,
+   "votée",
+   "votée,"
+  ],
+  [
+   2312.02,
+   "'International",
+   "Internationale"
+  ],
+  [
+   2311.94,
+   "l'International",
+   "l'Internationale"
+  ],
+  [
+   2314.66,
+   "rebattisera",
+   "rebaptisera"
+  ],
+  [
+   2316.28,
+   "partie",
+   "Parti"
+  ],
+  [
+   2318.74,
+   "sera",
+   "cette"
+  ],
+  [
+   2318.98,
+   "de",
+   ""
+  ],
+  [
+   2321.58,
+   "au",
+   "aux"
+  ],
+  [
+   2321.68,
+   "vainqueur,",
+   "vainqueurs :"
+  ],
+  [
+   2324.78,
+   "y",
+   "irez"
+  ],
+  [
+   2324.92,
+   "récourrirez",
+   "courir"
+  ],
+  [
+   2328.16,
+   "Partage",
+   "partage"
+  ],
+  [
+   2333.22,
+   "pour",
+   ""
+  ],
+  [
+   2333.38,
+   "une",
+   ""
+  ],
+  [
+   2333.5,
+   "humanité",
+   "L'Humanité,"
+  ]
+ ],
+ "morceaux": [
+  [
+   1.4,
+   8.2,
+   960,
+   540,
+   1040,
+   1.0,
+   1.06
+  ],
+  [
+   8.2,
+   16.92,
+   1150,
+   560,
+   1040,
+   1.12,
+   1.18
+  ],
+  [
+   16.92,
+   25.92,
+   1180,
+   560,
+   1040,
+   1.0,
+   1.06
+  ],
+  [
+   25.92,
+   36.3,
+   1000,
+   540,
+   1040,
+   1.12,
+   1.18
+  ]
+ ]
+}
