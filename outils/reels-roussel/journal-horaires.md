@@ -40,6 +40,7 @@ Phase de test des créneaux (demande de Tom, 26 novembre 2026). Une ligne par re
 | 2026-12-13 | dimanche | 22:01 | Secrétaires de mairie, « donnez-moi un exemple, madame » (Salon des maires, 25/11) | 2026-11-26-roussel-05-secretaires-de-mairie | 6b0997ef2cd9d9a060e3aecc |
 | 2026-12-14 | lundi | 18:46 | Commande publique réservée aux entreprises françaises (LCI, 25/11) | 2026-11-26-roussel-11-commande-publique | 6b0997efcbb9ba0dc0b11509 |
 
+| 2026-12-03 | jeudi | 17:15 | Bastien Bonnargent, « le RN porte le programme de Macron, en pire » (CNEWS, 02/12) | 2026-12-02-bonnargent-01-rn-macron-en-pire |
 Note du 27 novembre 2026 : jsDelivr refuse parfois l'adresse au hash court (« Package size exceeded ») ; l'adresse au hash complet du commit passe.
 
 
