@@ -1,0 +1,159 @@
+{
+ "source": "rush Ciné-Archives 12e congrès PCF 1950 (amorce.eu)",
+ "transcription": "(non versée)",
+ "contexte": "MAURICE THOREZ · GENNEVILLIERS, 1950",
+ "credit": "IMAGES : MARC MAURETTE, 1950 · CINÉ-ARCHIVES",
+ "accroche": [
+  "L'IMPÉRIALISME AMÉRICAIN",
+  "PRÉPARE LA GUERRE"
+ ],
+ "corrections": [
+  [
+   477.4,
+   "imperialiste",
+   "impérialiste"
+  ],
+  [
+   481.52,
+   "de",
+   "d'une"
+  ],
+  [
+   481.66,
+   "notre",
+   ""
+  ],
+  [
+   481.8,
+   "3e",
+   "troisième"
+  ],
+  [
+   502.24,
+   "fèbrilement",
+   "fébrilement"
+  ],
+  [
+   504.68,
+   "base",
+   "bases"
+  ],
+  [
+   512.36,
+   "occidentale,",
+   "occidental,"
+  ],
+  [
+   513.74,
+   "il",
+   "ils"
+  ],
+  [
+   513.88,
+   "dit",
+   "disent"
+  ],
+  [
+   516.34,
+   "Cap-Nord,",
+   "cap Nord,"
+  ],
+  [
+   524.38,
+   "Montrouet,",
+   "Monroe,"
+  ],
+  [
+   525.0,
+   "l'Amérique",
+   "« l'Amérique"
+  ],
+  [
+   525.7,
+   "Américains,",
+   "Américains »,"
+  ],
+  [
+   528.2,
+   "Trumam,",
+   "Truman :"
+  ],
+  [
+   528.88,
+   "le",
+   "« le"
+  ],
+  [
+   529.76,
+   "au",
+   "aux"
+  ],
+  [
+   530.02,
+   "capitaliste",
+   "capitalistes"
+  ],
+  [
+   530.6,
+   "américain.",
+   "américains »."
+  ]
+ ],
+ "morceaux": [
+  [
+   475.2,
+   483.0,
+   226,
+   160,
+   120,
+   1.0,
+   1.04
+  ],
+  [
+   483.0,
+   493.6,
+   215,
+   145,
+   190,
+   1.0,
+   1.04
+  ],
+  [
+   501.4,
+   509.4,
+   215,
+   150,
+   170,
+   1.0,
+   1.05
+  ],
+  [
+   509.4,
+   523.2,
+   228,
+   165,
+   120,
+   1.0,
+   1.04
+  ],
+  [
+   523.2,
+   528.7,
+   210,
+   140,
+   200,
+   1.0,
+   1.05
+  ],
+  [
+   528.7,
+   531.2,
+   192,
+   128,
+   256,
+   1.0,
+   1.03
+  ]
+ ],
+ "sortie": "."
+}
