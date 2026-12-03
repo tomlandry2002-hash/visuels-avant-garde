@@ -1,0 +1,105 @@
+{
+ "source": "/mnt/user-data/uploads/Movies/Roussel/reels/travail/ext-fr2-03-carte-vitale.mp4",
+ "decalage": 1444.1,
+ "accroche": [
+  "BAISSER LES COTISATIONS ?",
+  "CARTE VITALE OU *CARTE BLEUE* ?"
+ ],
+ "corrections": [
+  [
+   1458.46,
+   "mais",
+   "Mais"
+  ],
+  [
+   1467.8,
+   "l'artrette,",
+   "la retraite,"
+  ]
+ ],
+ "morceaux": [
+  [
+   1.5,
+   7.04,
+   790,
+   395,
+   760,
+   1.0,
+   1.06
+  ],
+  [
+   7.04,
+   7.85,
+   440,
+   420,
+   620,
+   1.0,
+   1.02
+  ],
+  [
+   14.36,
+   15.52,
+   746,
+   395,
+   760,
+   1.0,
+   1.04
+  ],
+  [
+   15.52,
+   20.64,
+   1497,
+   480,
+   640,
+   1.0,
+   1.06
+  ],
+  [
+   20.64,
+   26.0,
+   1121,
+   435,
+   760,
+   1.0,
+   1.06
+  ],
+  [
+   26.0,
+   32.0,
+   847,
+   435,
+   760,
+   1.12,
+   1.18
+  ],
+  [
+   32.0,
+   37.24,
+   902,
+   435,
+   760,
+   1.0,
+   1.06
+  ],
+  [
+   37.24,
+   40.2,
+   440,
+   420,
+   620,
+   1.0,
+   1.03
+  ],
+  [
+   40.2,
+   40.7,
+   876,
+   395,
+   760,
+   1.0,
+   1.02
+  ]
+ ],
+ "transcription": "/home/claude/fr2/transcription.jsonl",
+ "sortie": "/home/claude/fr2/r3"
+}
