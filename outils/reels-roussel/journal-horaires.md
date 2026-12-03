@@ -60,3 +60,8 @@ Série documentaire « De Jaurès à Mitterrand » (SLICE Qui ?) : à la demande
 Remaniement du 27 novembre 2026 : file mélangée (alternance actualité / archive, jamais deux fois la même émission d'affilée). Publer ne déplace pas un post programmé : posts recréés à l'identique, d'où les horaires à une minute près (17:16, 22:01…).
 | 2026-12-06 | samedi | 18:45 | Bastien Bonnargent, le plan à 140 milliards du RN, « combien de profs en moins ? » (Europe 1, 02/12) | 2026-12-02-bonnargent-02-rn-140-milliards |
 | 2026-12-09 | mercredi | 20:30 | Bastien Bonnargent, nationaliser Total, « des profiteurs de guerre » (Europe 1, 02/12) | 2026-12-02-bonnargent-03-total-profiteurs |
+
+20h de France 2 et franceinfo (Fabien Roussel, 03/12/2026) : trois reels. Note : Publer refuse (« 403 forbidden ») l'import d'une vidéo de 18,9 Mo depuis jsDelivr ; réencodée à 14 Mo, elle passe.
+| 2026-12-06 | dimanche | 20:30 | La 2 CV électrique fabriquée en Italie, Poissy, « nada, que dalle » (France 2/franceinfo, 03/12) | 2026-12-03-roussel-02-2cv-italie | 6b11ecbf12c8bca7df55332f |
+| 2026-12-07 | lundi | 22:00 | « Ce n'est pas la faute des immigrés », le RN et le bouc émissaire (20h France 2, 03/12) | 2026-12-03-roussel-01-usines-immigres | 6b11eb5db98259d341a303df |
+| 2026-12-11 | vendredi | 07:45 | Baisser les cotisations : carte Vitale ou carte bleue (France 2/franceinfo, 03/12) | 2026-12-03-roussel-03-carte-vitale | 6b11ebd0f5634c7e1434d5d8 |
