@@ -53,6 +53,10 @@ Série documentaire « De Jaurès à Mitterrand » (SLICE Qui ?) : à la demande
 
 | 2026-12-08 | mardi | 18:45 | Archive : obsèques d'Ambroise Croizat, février 1951 (« La Sociale », Gilles Perret) | 2026-12-03-archive-45-croizat-obseques | 6b11e8f3b98259d341a2fe7b |
 
+Archive Maurice Thorez, 12e congrès du PCF, Gennevilliers, avril 1950 (film de Marc Maurette, Ciné-Archives, via amorce.eu). Charte « grave » propre à la série (outils/reels-archives-graves/monter_grave.py : fond noir, image 3:2, sous-titres blancs par phrase), ouverture sur le visage, phonk « kulakovka-phonk-reel » (Pixabay, fournie par Tom) à fort niveau, validée par Tom le 4 décembre 2026.
+| 2026-12-13 | dimanche | 20:30 | Thorez 1950 : l'impérialisme américain, de Monroe à Truman | 2026-12-03-archive-thorez-01-imperialisme | 6b11f4d7cb58781989cba872 |
+| 2026-12-19 | samedi | 12:30 | Thorez 1950 : plan Marshall, pacte atlantique, « les pions des États-Unis » | 2026-12-03-archive-thorez-02-carcan-europeen | 6b11f50012c8bca7df5544d5 |
+
 ## Analyses
 
 (aucune pour l'instant)
