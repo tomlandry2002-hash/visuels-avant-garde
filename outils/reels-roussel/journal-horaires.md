@@ -51,6 +51,8 @@ Série documentaire « De Jaurès à Mitterrand » (SLICE Qui ?) : à la demande
 | 2026-12-29 | mardi | 18:45 | Doc SLICE Qui ? : Tours, les communistes gardent L'Humanité (anniversaire du vote) | 2026-11-28-archive-42-tours-humanite | 6b0b167291ea3b76c9e75544 |
 | 2027-01-06 | mercredi | 12:30 | Doc SLICE Qui ? : le dernier article de Jaurès | 2026-11-28-archive-43-jaures-dernier-article | 6b0b167368b49fb9cf4901e0 |
 
+| 2026-12-08 | mardi | 18:45 | Archive : obsèques d'Ambroise Croizat, février 1951 (« La Sociale », Gilles Perret) | 2026-12-03-archive-45-croizat-obseques | 6b11e8f3b98259d341a2fe7b |
+
 ## Analyses
 
 (aucune pour l'instant)
