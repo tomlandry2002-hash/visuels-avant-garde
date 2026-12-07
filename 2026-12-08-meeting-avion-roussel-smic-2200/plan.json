@@ -1,0 +1,235 @@
+{
+ "sortie": "/home/claude/ag-avion/r1",
+ "source": "/home/claude/ag-avion/r1/recadre.mp4",
+ "morceaux": [
+  [
+   2.9,
+   12.4,
+   657
+  ],
+  [
+   13.1,
+   31.0,
+   657
+  ],
+  [
+   49.3,
+   56.8,
+   657
+  ],
+  [
+   67.45,
+   93.2,
+   657
+  ]
+ ],
+ "sous_titres": [
+  [
+   0.1,
+   3.85,
+   [
+    "D’abord, nous voulons",
+    "augmenter le SMIC"
+   ]
+  ],
+  [
+   3.85,
+   5.85,
+   [
+    "à **2 200 euros** brut"
+   ]
+  ],
+  [
+   5.85,
+   7.4,
+   [
+    "et j’espère",
+    "que nous aurons"
+   ]
+  ],
+  [
+   7.73,
+   9.4,
+   [
+    "ce débat",
+    "pendant la campagne."
+   ]
+  ],
+  [
+   9.55,
+   16.95,
+   [
+    "Et nous, nous défendrons",
+    "toujours un **salaire brut**,"
+   ]
+  ],
+  [
+   17.63,
+   19.85,
+   [
+    "car le brut,",
+    "ce sont des cotisations"
+   ]
+  ],
+  [
+   19.85,
+   22.43,
+   [
+    "qui servent à financer",
+    "la retraite, la santé,"
+   ]
+  ],
+  [
+   22.95,
+   25.65,
+   [
+    "les allocations familiales,",
+    "les indemnités chômage,"
+   ]
+  ],
+  [
+   25.99,
+   27.4,
+   [
+    "les accidents du travail."
+   ]
+  ],
+  [
+   27.54,
+   29.72,
+   [
+    "Nous, entre une",
+    "carte bancaire"
+   ]
+  ],
+  [
+   29.72,
+   31.28,
+   [
+    "et une **carte Vitale**,"
+   ]
+  ],
+  [
+   31.72,
+   34.9,
+   [
+    "on fera toujours le choix",
+    "de la carte Vitale."
+   ]
+  ],
+  [
+   35.04,
+   36.96,
+   [
+    "Augmenter le SMIC",
+    "est une priorité,"
+   ]
+  ],
+  [
+   37.02,
+   40.06,
+   [
+    "mais ça ne suffira pas.",
+    "Ça ne suffira pas."
+   ]
+  ],
+  [
+   40.46,
+   42.4,
+   [
+    "Et c’est pour cela",
+    "que nous voulons indexer"
+   ]
+  ],
+  [
+   42.4,
+   44.18,
+   [
+    "tous les salaires",
+    "sur l’**inflation**,"
+   ]
+  ],
+  [
+   44.5,
+   46.86,
+   [
+    "comme c’était le cas avant,",
+    "jusque dans les années 80,"
+   ]
+  ],
+  [
+   47.38,
+   49.44,
+   [
+    "comme c’est toujours",
+    "le cas en Belgique"
+   ]
+  ],
+  [
+   49.44,
+   50.3,
+   [
+    "ou au Luxembourg."
+   ]
+  ],
+  [
+   51.04,
+   53.16,
+   [
+    "Oui, tous les salaires",
+    "doivent progresser"
+   ]
+  ],
+  [
+   53.16,
+   54.48,
+   [
+    "en même temps que l’inflation."
+   ]
+  ],
+  [
+   54.96,
+   56.32,
+   [
+    "Et de la même manière,",
+    "pour le public,"
+   ]
+  ],
+  [
+   56.84,
+   58.94,
+   [
+    "nous augmenterons de **10 %**",
+    "le point d’indice"
+   ]
+  ],
+  [
+   58.94,
+   60.65,
+   [
+    "des agents de",
+    "la fonction publique."
+   ]
+  ]
+ ],
+ "contexte": "Premier meeting de campagne de Fabien Roussel<br><b>Avion (Pas-de-Calais), 6 décembre 2026</b>",
+ "nom": "Fabien Roussel",
+ "qualite": "candidat du PCF à la présidentielle",
+ "t_nom": [
+  0.6,
+  5.5
+ ],
+ "fin_texte": "Le meeting en entier sur<br>la chaîne YouTube<br><b>du PCF</b>",
+ "fin_titre": "Meeting d’Avion · 6 décembre 2026",
+ "duree_fin": 3,
+ "miniature": {
+  "source": "/home/claude/ag-avion/r1/portrait.jpg",
+  "centre_x": 960,
+  "bandeau": "Présidentielle 2027",
+  "lignes": [
+   "Le SMIC",
+   "à **2 200 euros**"
+  ],
+  "pied": "Fabien Roussel, meeting d’Avion"
+ }
+}
