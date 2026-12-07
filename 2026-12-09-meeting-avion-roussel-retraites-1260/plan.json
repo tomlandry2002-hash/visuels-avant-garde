@@ -1,0 +1,199 @@
+{
+ "sortie": "/home/claude/ag-avion/r2",
+ "source": "/home/claude/ag-avion/r2/recadre.mp4",
+ "morceaux": [
+  [
+   2.0,
+   23.45,
+   657
+  ],
+  [
+   32.7,
+   47.45,
+   657
+  ],
+  [
+   64.15,
+   82.0,
+   657
+  ]
+ ],
+ "sous_titres": [
+  [
+   0.0,
+   3.2,
+   [
+    "Sachez quand même",
+    "que ce gouvernement,"
+   ]
+  ],
+  [
+   3.26,
+   7.9,
+   [
+    "dans le projet de loi",
+    "de financement de la Sécu,"
+   ]
+  ],
+  [
+   8.52,
+   10.45,
+   [
+    "ce gouvernement prévoit",
+    "qu’à partir de"
+   ]
+  ],
+  [
+   10.48,
+   14.6,
+   [
+    "**1 260 euros** par mois,"
+   ]
+  ],
+  [
+   15.34,
+   17.6,
+   [
+    "un retraité est",
+    "considéré comme riche"
+   ]
+  ],
+  [
+   17.66,
+   19.95,
+   [
+    "et qu’il peut participer"
+   ]
+  ],
+  [
+   19.98,
+   21.45,
+   [
+    "à l’effort de redressement",
+    "du pays."
+   ]
+  ],
+  [
+   21.45,
+   24.95,
+   [
+    "À partir de 1 260 euros",
+    "net par mois,"
+   ]
+  ],
+  [
+   25.03,
+   26.45,
+   [
+    "mesdames et messieurs",
+    "les retraités"
+   ]
+  ],
+  [
+   26.49,
+   28.3,
+   [
+    "de France et de Navarre,"
+   ]
+  ],
+  [
+   28.37,
+   30.43,
+   [
+    "vous êtes **riches**,",
+    "et donc vous allez payer"
+   ]
+  ],
+  [
+   30.47,
+   33.65,
+   [
+    "à hauteur de",
+    "**5,5 milliards** d’euros"
+   ]
+  ],
+  [
+   33.71,
+   36.2,
+   [
+    "pour renflouer les caisses",
+    "de l’État qu’ils ont vidées."
+   ]
+  ],
+  [
+   36.25,
+   38.75,
+   [
+    "Par contre, ceux qui sont",
+    "riches à millions,"
+   ]
+  ],
+  [
+   38.79,
+   40.95,
+   [
+    "vous ne leur prenez **zéro**."
+   ]
+  ],
+  [
+   40.99,
+   43.65,
+   [
+    "Eh bien nous,",
+    "on fera l’inverse,"
+   ]
+  ],
+  [
+   43.71,
+   46.35,
+   [
+    "et on vous dira",
+    "que les riches,"
+   ]
+  ],
+  [
+   46.37,
+   48.85,
+   [
+    "ils seront mis",
+    "à contribution,"
+   ]
+  ],
+  [
+   48.89,
+   52.65,
+   [
+    "et que les retraités,",
+    "ils devront être **augmentés**."
+   ]
+  ],
+  [
+   52.67,
+   54.05,
+   [
+    "C’est ça,",
+    "la justice sociale."
+   ]
+  ]
+ ],
+ "contexte": "Premier meeting de campagne de Fabien Roussel<br><b>Avion (Pas-de-Calais), 6 décembre 2026</b>",
+ "nom": "Fabien Roussel",
+ "qualite": "candidat du PCF à la présidentielle",
+ "t_nom": [
+  0.6,
+  5.5
+ ],
+ "fin_texte": "Le meeting en entier sur<br>la chaîne YouTube<br><b>du PCF</b>",
+ "fin_titre": "Meeting d’Avion · 6 décembre 2026",
+ "duree_fin": 3,
+ "miniature": {
+  "source": "/home/claude/ag-avion/r2/portrait.jpg",
+  "centre_x": 960,
+  "bandeau": "Présidentielle 2027",
+  "lignes": [
+   "**Riche**",
+   "à 1 260 euros ?"
+  ],
+  "pied": "Fabien Roussel, meeting d’Avion"
+ }
+}

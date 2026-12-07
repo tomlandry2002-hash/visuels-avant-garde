@@ -1,0 +1,195 @@
+{
+ "sortie": "/home/claude/ag-avion/r3",
+ "source": "/home/claude/ag-avion/r3/recadre.mp4",
+ "morceaux": [
+  [
+   1.42,
+   8.64,
+   657
+  ],
+  [
+   19.74,
+   34.9,
+   657
+  ],
+  [
+   42.4,
+   53.2,
+   657
+  ],
+  [
+   62.75,
+   72.6,
+   657
+  ]
+ ],
+ "sous_titres": [
+  [
+   0.0,
+   1.78,
+   [
+    "Il nous faut aussi nous",
+    "attaquer à la vie chère"
+   ]
+  ],
+  [
+   1.8,
+   4.88,
+   [
+    "et à la hausse des prix,",
+    "et notamment"
+   ]
+  ],
+  [
+   4.92,
+   7.22,
+   [
+    "mener la grande bataille",
+    "de l’énergie."
+   ]
+  ],
+  [
+   7.22,
+   9.88,
+   [
+    "Eh bien nous,",
+    "nous nous engageons"
+   ]
+  ],
+  [
+   9.9,
+   11.48,
+   [
+    "dès les élections passées"
+   ]
+  ],
+  [
+   11.56,
+   13.68,
+   [
+    "à baisser les taxes",
+    "et la TVA"
+   ]
+  ],
+  [
+   13.72,
+   16.63,
+   [
+    "sur l’électricité,",
+    "le gaz et l’essence"
+   ]
+  ],
+  [
+   16.68,
+   19.43,
+   [
+    "pour les baisser",
+    "de **30 %** sur vos factures,"
+   ]
+  ],
+  [
+   19.48,
+   22.38,
+   [
+    "pour tous les ménages,",
+    "comme pour les entreprises."
+   ]
+  ],
+  [
+   22.43,
+   25.43,
+   [
+    "Et nous le ferons grâce",
+    "à une grande entreprise"
+   ]
+  ],
+  [
+   25.49,
+   28.78,
+   [
+    "publique de l’énergie",
+    "réunissant EDF et GDF,"
+   ]
+  ],
+  [
+   28.81,
+   30.48,
+   [
+    "comme c’était le cas avant,"
+   ]
+  ],
+  [
+   30.53,
+   33.18,
+   [
+    "avec Engie et Total,",
+    "que nous **nationaliserons**."
+   ]
+  ],
+  [
+   33.28,
+   35.08,
+   [
+    "Nationaliser,"
+   ]
+  ],
+  [
+   35.14,
+   36.88,
+   [
+    "c’est pas violent,"
+   ]
+  ],
+  [
+   36.94,
+   38.68,
+   [
+    "c’est pas un gros mot,"
+   ]
+  ],
+  [
+   38.72,
+   40.15,
+   [
+    "c’est tout simplement",
+    "reprendre la main"
+   ]
+  ],
+  [
+   40.18,
+   41.51,
+   [
+    "sur nos outils",
+    "de production"
+   ]
+  ],
+  [
+   41.54,
+   43.03,
+   [
+    "et les mettre",
+    "au service du peuple."
+   ]
+  ]
+ ],
+ "contexte": "Premier meeting de campagne de Fabien Roussel<br><b>Avion (Pas-de-Calais), 6 décembre 2026</b>",
+ "nom": "Fabien Roussel",
+ "qualite": "candidat du PCF à la présidentielle",
+ "t_nom": [
+  0.6,
+  5.5
+ ],
+ "fin_texte": "Le meeting en entier sur<br>la chaîne YouTube<br><b>du PCF</b>",
+ "fin_titre": "Meeting d’Avion · 6 décembre 2026",
+ "duree_fin": 3,
+ "miniature": {
+  "source": "/home/claude/ag-avion/r3/portrait.jpg",
+  "centre_x": 960,
+  "bandeau": "Présidentielle 2027",
+  "lignes": [
+   "**–30 %**",
+   "sur les factures"
+  ],
+  "pied": "Fabien Roussel, meeting d’Avion"
+ }
+}
