@@ -1,0 +1,107 @@
+{
+ "source": "/mnt/user-data/uploads/Movies/Roussel/reels/travail/ext-01-urss.mp4",
+ "transcription": "/home/claude/tf1/transcription.jsonl",
+ "decalage": 107.4,
+ "sortie": "/home/claude/tf1/2026-12-14-roussel-01-urss",
+ "accroche": [
+  "« DES MILLIONS DE MORTS »",
+  "ROUSSEL RÉPOND SUR *L'URSS*"
+ ],
+ "corrections": [
+  [
+   130.97,
+   "salinisme",
+   "stalinisme,"
+  ],
+  [
+   132.39,
+   "Chine,",
+   "Chine"
+  ],
+  [
+   133.43,
+   "marouillis.",
+   "maoïsme."
+  ],
+  [
+   142.03,
+   "Et",
+   "Y"
+  ]
+ ],
+ "morceaux": [
+  [
+   1.4,
+   5.0,
+   681,
+   584,
+   700,
+   1.0,
+   1.05
+  ],
+  [
+   5.0,
+   7.64,
+   704,
+   487,
+   760,
+   1.12,
+   1.18
+  ],
+  [
+   7.64,
+   11.9,
+   1179,
+   426,
+   760,
+   1.0,
+   1.05
+  ],
+  [
+   21.45,
+   26.64,
+   1208,
+   461,
+   760,
+   1.12,
+   1.18
+  ],
+  [
+   26.64,
+   29.28,
+   1329,
+   582,
+   700,
+   1.0,
+   1.05
+  ],
+  [
+   29.28,
+   31.56,
+   640,
+   380,
+   760,
+   1.12,
+   1.18
+  ],
+  [
+   31.56,
+   35.28,
+   1296,
+   585,
+   700,
+   1.0,
+   1.05
+  ],
+  [
+   35.28,
+   40.6,
+   660,
+   390,
+   760,
+   1.12,
+   1.18
+  ]
+ ],
+ "debord": true
+}

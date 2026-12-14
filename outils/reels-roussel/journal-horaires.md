@@ -69,3 +69,11 @@ Remaniement du 27 novembre 2026 : file mélangée (alternance actualité / archi
 | 2026-12-06 | dimanche | 20:30 | La 2 CV électrique fabriquée en Italie, Poissy, « nada, que dalle » (France 2/franceinfo, 03/12) | 2026-12-03-roussel-02-2cv-italie | 6b11ecbf12c8bca7df55332f |
 | 2026-12-07 | lundi | 22:00 | « Ce n'est pas la faute des immigrés », le RN et le bouc émissaire (20h France 2, 03/12) | 2026-12-03-roussel-01-usines-immigres | 6b11eb5db98259d341a303df |
 | 2026-12-11 | vendredi | 07:45 | Baisser les cotisations : carte Vitale ou carte bleue (France 2/franceinfo, 03/12) | 2026-12-03-roussel-03-carte-vitale | 6b11ebd0f5634c7e1434d5d8 |
+
+« Route nationale », LE 20H de TF1 (Fabien Roussel, 14/12/2026) : six reels. Reportage en voiture et en usine, logos TF1 en haut à droite et « Route nationale » / « 2027 » en bas à gauche (cadrage avec debord, variante locale d'ajuster).
+| 2026-12-14 | lundi | 20:30 | « Beaucoup d'assistés » : France du travail plutôt que France des allocations (TF1, 14/12) | 2026-12-14-roussel-06-assistanat |
+| 2026-12-15 | mardi | 12:30 | Mélenchon ou Roussel : les bras ouverts ou le poing (TF1, 14/12) | 2026-12-14-roussel-02-melenchon |
+| 2026-12-16 | mercredi | 07:45 | Nationaliser Total, 20 milliards de bénéfices (TF1, 14/12) | 2026-12-14-roussel-05-total |
+| 2026-12-17 | jeudi | 17:15 | « Des millions de morts » : Roussel répond sur l'URSS (TF1, 14/12) | 2026-12-14-roussel-01-urss |
+| 2026-12-18 | vendredi | 20:30 | SMIC à 1 700 € net face à un patron du ferroviaire (TF1, 14/12) | 2026-12-14-roussel-03-smic |
+| 2026-12-21 | lundi | 18:45 | Retraite à 60 ans : faire cotiser les dividendes (TF1, 14/12) | 2026-12-14-roussel-04-retraites |

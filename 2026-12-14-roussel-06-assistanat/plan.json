@@ -1,0 +1,132 @@
+{
+ "source": "/mnt/user-data/uploads/Movies/Roussel/reels/travail/ext-06-assistanat.mp4",
+ "transcription": "/home/claude/tf1/transcription.jsonl",
+ "decalage": 587.9,
+ "sortie": "/home/claude/tf1/2026-12-14-roussel-06-assistanat",
+ "accroche": [
+  "« BEAUCOUP D'ASSISTÉS »…",
+  "ROUSSEL : *FRANCE DU TRAVAIL*"
+ ],
+ "corrections": [
+  [
+   591.09,
+   "Lausselle,",
+   "Roussel,"
+  ],
+  [
+   593.57,
+   "d'assistans,",
+   "d'assistés,"
+  ],
+  [
+   600.85,
+   "aujourd'hui",
+   "aujourd'hui ?"
+  ],
+  [
+   601.29,
+   "?",
+   ""
+  ],
+  [
+   604.71,
+   "Il",
+   ""
+  ],
+  [
+   605.07,
+   "faut",
+   ""
+  ],
+  [
+   605.43,
+   "bien",
+   "Fabien"
+  ],
+  [
+   606.05,
+   "rouler",
+   "Roussel,"
+  ],
+  [
+   606.27,
+   "celle,",
+   ""
+  ]
+ ],
+ "morceaux": [
+  [
+   1.49,
+   5.56,
+   1220,
+   830,
+   1080,
+   1.0,
+   1.0
+  ],
+  [
+   5.56,
+   8.6,
+   900,
+   420,
+   840,
+   1.0,
+   1.05
+  ],
+  [
+   8.6,
+   11.08,
+   920,
+   740,
+   1080,
+   1.0,
+   1.0
+  ],
+  [
+   11.08,
+   13.8,
+   900,
+   420,
+   840,
+   1.0,
+   1.05
+  ],
+  [
+   16.5,
+   19.12,
+   900,
+   600,
+   900,
+   1.0,
+   1.04
+  ],
+  [
+   19.12,
+   21.04,
+   1050,
+   420,
+   840,
+   1.0,
+   1.05
+  ],
+  [
+   21.04,
+   28.88,
+   1500,
+   860,
+   900,
+   1.0,
+   1.04
+  ],
+  [
+   28.88,
+   35.4,
+   1350,
+   440,
+   840,
+   1.0,
+   1.05
+  ]
+ ],
+ "debord": true
+}
