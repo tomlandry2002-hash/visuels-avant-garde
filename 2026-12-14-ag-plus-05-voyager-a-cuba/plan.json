@@ -1,0 +1,181 @@
+{
+ "sortie": "/home/claude/agp/r3",
+ "source": "extrait3.mp4",
+ "morceaux": [
+  [
+   6.2,
+   39.6,
+   1150
+  ],
+  [
+   50.6,
+   67.6,
+   1150
+  ]
+ ],
+ "sous_titres": [
+  [
+   0.1,
+   3.6,
+   [
+    "Par exemple, si un bateau",
+    "de n’importe quel pays"
+   ]
+  ],
+  [
+   3.6,
+   5.75,
+   [
+    "accoste sur un port cubain,"
+   ]
+  ],
+  [
+   5.8,
+   8.2,
+   [
+    "ce bateau ne peut pas",
+    "se rendre aux **États-Unis**"
+   ]
+  ],
+  [
+   8.2,
+   10.0,
+   [
+    "pendant une période",
+    "de **six mois**."
+   ]
+  ],
+  [
+   10.8,
+   13.05,
+   [
+    "Il y a d’autres mesures,",
+    "par exemple"
+   ]
+  ],
+  [
+   13.1,
+   17.3,
+   [
+    "après l’inclusion de Cuba",
+    "dans cette liste des États"
+   ]
+  ],
+  [
+   17.3,
+   19.45,
+   [
+    "qui soutiennent",
+    "le **terrorisme**."
+   ]
+  ],
+  [
+   20.5,
+   22.0,
+   [
+    "Si vous, en tant",
+    "que Français,"
+   ]
+  ],
+  [
+   22.0,
+   23.9,
+   [
+    "vous voulez voyager",
+    "aux États-Unis"
+   ]
+  ],
+  [
+   24.0,
+   27.05,
+   [
+    "après avoir voyagé à Cuba,",
+    "c’est **impossible**"
+   ]
+  ],
+  [
+   27.1,
+   30.0,
+   [
+    "parce que vous",
+    "ne bénéficiez plus"
+   ]
+  ],
+  [
+   30.05,
+   33.4,
+   [
+    "de l’exemption de visa",
+    "pour aller aux États-Unis."
+   ]
+  ],
+  [
+   33.5,
+   36.45,
+   [
+    "Mais c’est aussi",
+    "plus simple que ça."
+   ]
+  ],
+  [
+   36.9,
+   40.5,
+   [
+    "Si un citoyen veut envoyer",
+    "de l’argent vers Cuba"
+   ]
+  ],
+  [
+   40.9,
+   44.0,
+   [
+    "et qu’il y a le nom **Cuba**",
+    "sur les documents"
+   ]
+  ],
+  [
+   44.0,
+   45.25,
+   [
+    "de la transaction,"
+   ]
+  ],
+  [
+   45.3,
+   46.3,
+   [
+    "c’est immédiatement **bloqué**."
+   ]
+  ],
+  [
+   46.3,
+   50.4,
+   [
+    "On peut aller jusqu’à",
+    "fermer ton compte bancaire."
+   ]
+  ]
+ ],
+ "fin_texte": "L’entretien en entier sur<br>la chaîne YouTube<br><b>L’Avant-Garde Plus</b>",
+ "miniature": {
+  "source": "/home/claude/agp/portrait-ernesto3.jpg",
+  "centre_x": 1480,
+  "bandeau": "AG+",
+  "lignes": [
+   "Voyager à **Cuba**",
+   "vous ferme",
+   "les **États-Unis**"
+  ],
+  "pied": "Ernesto González, ambassade de Cuba",
+  "logo": "/home/claude/depot-visuels/outils/reels-ag-plus/logos/agplus-blanc.png"
+ },
+ "contexte": "Extrait de l’émission<br><b>« Comprendre le blocus contre Cuba »</b>",
+ "fin_titre": "Comprendre le blocus contre Cuba · #05",
+ "duree_fin": 3,
+ "nom": "Ernesto González",
+ "qualite": "Ambassade de Cuba en France",
+ "t_nom": [
+  0.6,
+  5.5
+ ]
+}

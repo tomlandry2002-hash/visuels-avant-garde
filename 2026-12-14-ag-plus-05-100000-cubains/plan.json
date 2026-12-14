@@ -1,0 +1,168 @@
+{
+ "sortie": "/home/claude/agp/r1",
+ "source": "extrait1.mp4",
+ "morceaux": [
+  [
+   4.4,
+   18.9,
+   1180
+  ],
+  [
+   41.25,
+   50.5,
+   1180
+  ],
+  [
+   66.1,
+   90.5,
+   1180
+  ]
+ ],
+ "sous_titres": [
+  [
+   0.05,
+   1.6,
+   [
+    "On a mentionné un chiffre,"
+   ]
+  ],
+  [
+   1.7,
+   5.95,
+   [
+    "c’est que le blocus a causé",
+    "des dommages qui valent"
+   ]
+  ],
+  [
+   6.05,
+   10.95,
+   [
+    "à peu près **170 milliards**",
+    "de dollars depuis son début,"
+   ]
+  ],
+  [
+   11.15,
+   14.5,
+   [
+    "c’est-à-dire plus de",
+    "20 millions de dollars par jour."
+   ]
+  ],
+  [
+   14.55,
+   18.15,
+   [
+    "Il y a eu cet ordre exécutif",
+    "du 29 janvier 2026"
+   ]
+  ],
+  [
+   18.15,
+   22.15,
+   [
+    "qui a en effet imposé",
+    "un **blocus pétrolier**"
+   ]
+  ],
+  [
+   22.15,
+   23.75,
+   [
+    "contre notre pays."
+   ]
+  ],
+  [
+   23.85,
+   27.1,
+   [
+    "Il y a évidemment",
+    "des coupures d’électricité,"
+   ]
+  ],
+  [
+   27.15,
+   29.45,
+   [
+    "mais il y a les transports",
+    "qui sont affectés,"
+   ]
+  ],
+  [
+   29.55,
+   33.4,
+   [
+    "les systèmes d’éducation,",
+    "et surtout la **santé**."
+   ]
+  ],
+  [
+   33.95,
+   35.4,
+   [
+    "Selon les dernières données"
+   ]
+  ],
+  [
+   35.4,
+   37.85,
+   [
+    "de notre ministère",
+    "de la Santé publique,"
+   ]
+  ],
+  [
+   37.85,
+   42.35,
+   [
+    "il y a, juste pour",
+    "vous dire un exemple,"
+   ]
+  ],
+  [
+   42.45,
+   44.6,
+   [
+    "il y a presque **100 000** Cubains",
+    "qui sont en attente"
+   ]
+  ],
+  [
+   44.6,
+   46.5,
+   [
+    "d’une opération chirurgicale,"
+   ]
+  ],
+  [
+   46.5,
+   48.15,
+   [
+    "dont **11 000** enfants."
+   ]
+  ]
+ ],
+ "fin_texte": "L’entretien en entier sur<br>la chaîne YouTube<br><b>L’Avant-Garde Plus</b>",
+ "miniature": {
+  "source": "/home/claude/agp/portrait-ernesto.jpg",
+  "centre_x": 1300,
+  "bandeau": "AG+",
+  "lignes": [
+   "**100 000** Cubains",
+   "attendent",
+   "une **opération**"
+  ],
+  "pied": "Ernesto González, ambassade de Cuba",
+  "logo": "/home/claude/depot-visuels/outils/reels-ag-plus/logos/agplus-blanc.png"
+ },
+ "contexte": "Extrait de l’émission<br><b>« Comprendre le blocus contre Cuba »</b>",
+ "fin_titre": "Comprendre le blocus contre Cuba · #05",
+ "duree_fin": 3,
+ "nom": "Ernesto González",
+ "qualite": "Ambassade de Cuba en France",
+ "t_nom": [
+  0.6,
+  5.5
+ ]
+}

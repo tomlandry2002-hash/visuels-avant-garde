@@ -1,0 +1,214 @@
+{
+ "sortie": "/home/claude/agp/r2",
+ "source": "extrait2.mp4",
+ "morceaux": [
+  [
+   1.75,
+   29.1,
+   1180
+  ],
+  [
+   41.25,
+   45.6,
+   1180
+  ],
+  [
+   59.1,
+   60.4,
+   1180
+  ],
+  [
+   61.2,
+   87.75,
+   1180
+  ]
+ ],
+ "sous_titres": [
+  [
+   0.05,
+   4.2,
+   [
+    "Si on lit le mémorandum",
+    "de Lester D. Mallory,"
+   ]
+  ],
+  [
+   4.25,
+   6.35,
+   [
+    "qui était à l’époque",
+    "sous-secrétaire d’État"
+   ]
+  ],
+  [
+   6.35,
+   10.15,
+   [
+    "pour les affaires étrangères,",
+    "on le voit clairement."
+   ]
+  ],
+  [
+   10.85,
+   14.95,
+   [
+    "« Il est important que",
+    "les États-Unis fassent"
+   ]
+  ],
+  [
+   14.95,
+   18.15,
+   [
+    "absolument tout pour",
+    "**affamer le peuple cubain**"
+   ]
+  ],
+  [
+   18.15,
+   22.05,
+   [
+    "et pour provoquer une révolte",
+    "interne qui puisse faire"
+   ]
+  ],
+  [
+   22.05,
+   23.9,
+   [
+    "tomber le gouvernement. »"
+   ]
+  ],
+  [
+   24.15,
+   25.8,
+   [
+    "Et c’est ça la logique"
+   ]
+  ],
+  [
+   25.8,
+   27.35,
+   [
+    "qui s’applique",
+    "encore **aujourd’hui**."
+   ]
+  ],
+  [
+   27.4,
+   29.7,
+   [
+    "Est-ce que Cuba",
+    "représente une **menace**"
+   ]
+  ],
+  [
+   29.75,
+   31.7,
+   [
+    "pour les États-Unis,",
+    "comme ils le disent ?"
+   ]
+  ],
+  [
+   31.8,
+   33.0,
+   [
+    "Évidemment, non."
+   ]
+  ],
+  [
+   33.1,
+   36.35,
+   [
+    "Mais Cuba, même si Cuba",
+    "ne représente pas une menace,"
+   ]
+  ],
+  [
+   36.4,
+   40.4,
+   [
+    "Cuba représente un **défi**",
+    "pour les États-Unis,"
+   ]
+  ],
+  [
+   40.7,
+   43.6,
+   [
+    "parce que ce que les",
+    "gouvernements successifs"
+   ]
+  ],
+  [
+   43.6,
+   45.7,
+   [
+    "n’ont pas pu accepter",
+    "et tolérer,"
+   ]
+  ],
+  [
+   45.9,
+   50.6,
+   [
+    "c’est qu’on a construit",
+    "un **système différent**"
+   ]
+  ],
+  [
+   50.6,
+   53.75,
+   [
+    "et qu’on a démontré",
+    "que ce système,"
+   ]
+  ],
+  [
+   53.8,
+   55.95,
+   [
+    "qui ne se soumet pas",
+    "aux ordres des États-Unis,"
+   ]
+  ],
+  [
+   55.95,
+   57.6,
+   [
+    "est en fait **possible**."
+   ]
+  ],
+  [
+   57.8,
+   59.55,
+   [
+    "Et c’est pour ça qu’il y a",
+    "cet **acharnement**."
+   ]
+  ]
+ ],
+ "fin_texte": "L’entretien en entier sur<br>la chaîne YouTube<br><b>L’Avant-Garde Plus</b>",
+ "miniature": {
+  "source": "/home/claude/agp/portrait-ernesto2.jpg",
+  "centre_x": 1480,
+  "bandeau": "AG+",
+  "lignes": [
+   "« **Affamer**",
+   "le peuple",
+   "**cubain** »"
+  ],
+  "pied": "Ernesto González, ambassade de Cuba",
+  "logo": "/home/claude/depot-visuels/outils/reels-ag-plus/logos/agplus-blanc.png"
+ },
+ "contexte": "Extrait de l’émission<br><b>« Comprendre le blocus contre Cuba »</b>",
+ "fin_titre": "Comprendre le blocus contre Cuba · #05",
+ "duree_fin": 3,
+ "nom": "Ernesto González",
+ "qualite": "Ambassade de Cuba en France",
+ "t_nom": [
+  0.6,
+  5.5
+ ]
+}

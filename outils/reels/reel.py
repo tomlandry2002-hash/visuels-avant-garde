@@ -176,6 +176,11 @@ def miniature(m, dossier):
         im = Image.fromarray(bichro(np.asarray(im.convert('L')), table())[0])
     fond = os.path.join(dossier, 'miniature-fond.jpg'); im.save(fond, quality=92)
     logo = open(os.path.join(ICI, 'logo-ag.svg')).read().replace('<svg ', '<svg width="75" height="75" ', 1)
+    lg_l, pd_l = 268, 378
+    if m.get('logo'):  # logo PNG facultatif (AG+ pour les reels AG+), à la place du logo AG rond
+        lw = round(Image.open(m['logo']).width * 52 / Image.open(m['logo']).height)
+        logo = f'<img src="file://{m["logo"]}" style="height:52px;width:{lw}px;margin-top:11px">'
+        lg_l = 268 - (lw - 75) // 2; pd_l = lg_l + lw + 34
     def b(s):
         out, o = '', False
         for i, x in enumerate(s.split('**')):
@@ -191,8 +196,8 @@ def miniature(m, dossier):
 .bd{{display:inline-block;height:52px;padding:0 44px;margin-bottom:20px;background:linear-gradient(90deg,#c41d22,#dc2a2a);font-weight:800;font-style:italic;font-size:34px;line-height:52px;text-transform:uppercase}}
 .ti{{font-size:{m.get('taille', 80)}px;line-height:1.2;letter-spacing:-.02em;text-shadow:0 0 48px rgba(0,0,0,.6),0 2px 14px rgba(0,0,0,.45)}}.ti b{{font-weight:700}}
 .bl{{position:absolute;left:108px;right:108px;bottom:{1920 - 1490}px}}
-.lg{{position:absolute;left:268px;top:1530px;width:75px;height:75px}}
-.pd{{position:absolute;left:378px;top:1567px;transform:translateY(-50%);font-style:italic;font-size:28px}}
+.lg{{position:absolute;left:{lg_l}px;top:1530px;height:75px}}
+.pd{{position:absolute;left:{pd_l}px;top:1567px;transform:translateY(-50%);font-style:italic;font-size:28px}}
 </style></head><body><img class="f" src="file://{fond}"><div class="v"></div><div class="o"></div><div class="o2"></div>
 <div class="bl">{f'<div class="bd">{m["bandeau"]}</div>' if m.get('bandeau') else ''}<div class="ti">{titre}</div></div>
 <div class="lg">{logo}</div><div class="pd">{m.get('pied', 'À lire sur lavantgarde.fr')}</div></body></html>"""
