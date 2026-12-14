@@ -1,0 +1,203 @@
+{
+ "sortie": "/home/claude/agp/r4",
+ "source": "/mnt/user-data/uploads/#05_Cuba/reels/extrait4.mp4",
+ "morceaux": [
+  [
+   1.85,
+   34.6,
+   270
+  ],
+  [
+   42.9,
+   70.4,
+   270
+  ]
+ ],
+ "sous_titres": [
+  [
+   0.05,
+   2.5,
+   [
+    "C’est-à-dire qu’à partir",
+    "de ce moment-là,"
+   ]
+  ],
+  [
+   2.55,
+   4.15,
+   [
+    "toute entreprise",
+    "ou toute personne"
+   ]
+  ],
+  [
+   4.15,
+   6.8,
+   [
+    "qui veut commercer",
+    "avec **Cuba**"
+   ]
+  ],
+  [
+   6.85,
+   10.2,
+   [
+    "n’a plus le droit de commercer",
+    "avec les **États-Unis**"
+   ]
+  ],
+  [
+   10.2,
+   11.2,
+   [
+    "pendant un certain temps."
+   ]
+  ],
+  [
+   12.15,
+   15.0,
+   [
+    "C’est ce qu’on appelle",
+    "l’**extraterritorialité** des lois"
+   ]
+  ],
+  [
+   16.35,
+   19.4,
+   [
+    "qui font que",
+    "les États-Unis ont réussi"
+   ]
+  ],
+  [
+   19.45,
+   22.7,
+   [
+    "à imposer leurs lois en dehors",
+    "même de leur territoire."
+   ]
+  ],
+  [
+   24.65,
+   27.5,
+   [
+    "Et en dépit du reste,"
+   ]
+  ],
+  [
+   28.35,
+   30.2,
+   [
+    "les entreprises françaises,",
+    "les **banques françaises**"
+   ]
+  ],
+  [
+   30.25,
+   32.75,
+   [
+    "sont soumises",
+    "à ce système."
+   ]
+  ],
+  [
+   32.85,
+   35.1,
+   [
+    "Contrairement à ce qu’on",
+    "voudrait nous faire croire,"
+   ]
+  ],
+  [
+   35.15,
+   38.6,
+   [
+    "Obama n’a pas tant milité",
+    "pour la levée du blocus,"
+   ]
+  ],
+  [
+   38.65,
+   39.9,
+   [
+    "il l’avait même renforcé,"
+   ]
+  ],
+  [
+   39.95,
+   42.8,
+   [
+    "puisque maintenant,",
+    "toutes les banques"
+   ]
+  ],
+  [
+   42.85,
+   46.3,
+   [
+    "qui utilisent le dollar dans",
+    "leurs transactions avec Cuba"
+   ]
+  ],
+  [
+   46.35,
+   50.3,
+   [
+    "doivent payer",
+    "de lourdes amendes,"
+   ]
+  ],
+  [
+   50.35,
+   53.1,
+   [
+    "et ça a été le cas de",
+    "nombreuses banques françaises,"
+   ]
+  ],
+  [
+   53.15,
+   54.7,
+   [
+    "notamment **BNP Paribas**,"
+   ]
+  ],
+  [
+   54.75,
+   57.2,
+   [
+    "qui a dû payer une amende",
+    "aux États-Unis de"
+   ]
+  ],
+  [
+   57.25,
+   60.25,
+   [
+    "**8,9 milliards** de dollars."
+   ]
+  ]
+ ],
+ "fin_texte": "L’entretien en entier sur<br>la chaîne YouTube<br><b>L’Avant-Garde Plus</b>",
+ "miniature": {
+  "source": "/home/claude/agp/portrait-babette.jpg",
+  "centre_x": 560,
+  "bandeau": "AG+",
+  "lignes": [
+   "Le blocus",
+   "s’impose aussi",
+   "à la **France**"
+  ],
+  "pied": "Babette, responsable internationale de la JC",
+  "logo": "/home/claude/depot-visuels/outils/reels-ag-plus/logos/agplus-blanc.png"
+ },
+ "contexte": "Extrait de l’émission<br><b>« Comprendre le blocus contre Cuba »</b>",
+ "fin_titre": "Comprendre le blocus contre Cuba · #05",
+ "duree_fin": 3,
+ "nom": "Babette",
+ "qualite": "Responsable internationale de la JC",
+ "t_nom": [
+  0.6,
+  5.5
+ ]
+}
