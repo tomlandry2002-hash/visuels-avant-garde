@@ -1,0 +1,168 @@
+{
+ "source": "/chemin/vers/source.mp4",
+ "transcription": "transcription.jsonl",
+ "sortie": "reel",
+ "debut": 33.0,
+ "fin": 141.6,
+ "annee": "1992",
+ "lieu_date": "Paris, 16 juillet 1992",
+ "titre": "La colère de Badinter",
+ "taille_titre": 84,
+ "credit": "Archives INA",
+ "voix": {
+  "journal": {
+   "label": "Journal de FR3",
+   "style": "recit"
+  },
+  "reportage": {
+   "label": "Reportage",
+   "style": "recit"
+  },
+  "foule": {
+   "label": "Dans l’assistance",
+   "style": "foule"
+  },
+  "badinter": {
+   "label": "Robert Badinter",
+   "style": "fort"
+  },
+  "rescapee": {
+   "label": "Une rescapée",
+   "style": "temoin"
+  }
+ },
+ "groupes": [
+  [
+   "reportage",
+   "Des *sifflets* pour le Président."
+  ],
+  [
+   "reportage",
+   "Ce devait être une commémoration *digne.*"
+  ],
+  [
+   "reportage",
+   "Cinquante ans après la rafle du Vel d’Hiv,"
+  ],
+  [
+   "reportage",
+   "François Mitterrand avait fait un geste en venant y assister."
+  ],
+  [
+   "reportage",
+   "Mais la moitié de l’assistance le *sifflait* dès son arrivée."
+  ],
+  [
+   "reportage",
+   "La déclaration du président de la République, le 14 juillet,"
+  ],
+  [
+   "reportage",
+   "selon laquelle la République n’est pas comptable des actes de Vichy,"
+  ],
+  [
+   "reportage",
+   "n’est pas passée auprès d’une partie de la communauté juive."
+  ],
+  [
+   "foule",
+   "**Vichy !**"
+  ],
+  [
+   "foule",
+   "**Vichy !**"
+  ],
+  [
+   "foule",
+   "**Vichy !**"
+  ],
+  [
+   "reportage",
+   "Réaction de Robert Badinter à ces cris : la *colère.*"
+  ],
+  [
+   "badinter",
+   "Je me serais attendu à tout éprouver,"
+  ],
+  [
+   "badinter",
+   "sauf le sentiment que j’ai ressenti il y a un instant"
+  ],
+  [
+   "badinter",
+   "et que je vous livre avec toute ma *force* *d’homme.*"
+  ],
+  [
+   "badinter",
+   "Vous m’avez fait **honte !**"
+  ],
+  [
+   "badinter",
+   "Vous m’avez fait *honte* en pensant à ce qui s’est passé **là !**"
+  ],
+  [
+   "badinter",
+   "Vous m’avez fait **honte !**"
+  ],
+  [
+   "badinter",
+   "Il y a des moments où il est dit, dans la parole :"
+  ],
+  [
+   "badinter",
+   "« Les *morts* vous *écoutent* ! »"
+  ],
+  [
+   "badinter",
+   "Croyez-vous qu’ils vous *écoutent ?*"
+  ],
+  [
+   "reportage",
+   "Cet incident aurait presque fait oublier qu’il s’agissait de commémorer un drame."
+  ],
+  [
+   "reportage",
+   "Mais une femme qui a vécu la rafle du Vel d’Hiv est venue la raconter."
+  ],
+  [
+   "rescapee",
+   "Dans cette situation effarante,"
+  ],
+  [
+   "rescapee",
+   "j’avais remarqué que la verrière était *bleue.*"
+  ],
+  [
+   "rescapee",
+   "J’aimais déjà beaucoup cette couleur,"
+  ],
+  [
+   "rescapee",
+   "mais je ne comprenais pas comment elle pouvait être associée"
+  ],
+  [
+   "rescapee",
+   "à *l’horreur* que nous vivions à ce moment-là."
+  ],
+  [
+   "reportage",
+   "Symboliquement, c’est avec cette femme que François Mitterrand"
+  ],
+  [
+   "reportage",
+   "a déposé une gerbe au pied de la plaque commémorative."
+  ],
+  [
+   "reportage",
+   "Il y a cinquante ans, jour pour jour, ici, il y avait un *vélodrome.*"
+  ],
+  [
+   "reportage",
+   "*12 884* *Juifs* y ont été parqués par des policiers *français*"
+  ],
+  [
+   "reportage",
+   "avant de partir pour les camps de la *mort.*"
+  ]
+ ]
+}
