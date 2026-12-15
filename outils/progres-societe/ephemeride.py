@@ -38,11 +38,12 @@ POLICES = {  # police du titre : (famille CSS, graisse, style, capitales, interl
 def doc(a, cat, police):
     etiq, fond, deco = CATS[cat]; img = os.path.abspath(a.image)
     fam, gr, st, caps, lh, corps = POLICES[police]
-    ilya = datetime.date.today().year - int(a.annee)
+    ref = int(a.publication[:4]) if a.publication else datetime.date.today().year
+    ilya = a.ilya or (ref - int(a.annee))
     c = f'<div style="position:absolute;left:0;top:0;width:1080px;height:720px;background:url(\'file://{img}\') {a.pos}/cover"></div>'
     c += sym(52, CLAIR, 'left:48px;top:44px')
     c += (f'<p id="dt" style="left:72px;top:768px;font-weight:900;font-size:40px;line-height:1;text-transform:uppercase;color:{GREGE}">'
-          f'{e(typo(a.date))} {e(a.annee)}<span style="font-weight:700;text-transform:none;color:{GREGE2}">, il y a {ilya}\u00a0ans</span></p>')
+          f'{e(typo(a.date))} {e(typo(a.annee_affiche or a.annee))}<span style="font-weight:700;text-transform:none;color:{GREGE2}">, il y a {ilya}\u00a0ans</span></p>')
     tt = 'uppercase' if caps else 'none'
     c += (f'<div id="fit" style="position:absolute;left:{80 if st=='italic' else 66}px;right:50px;top:830px">'
           f'<p style="position:static;font-family:{fam};font-weight:{gr};font-style:{st};font-size:{corps}px;line-height:{lh};text-transform:{tt};letter-spacing:{".01em" if caps else "-.01em"}">{relief(a.titre)}</p>'
@@ -59,6 +60,9 @@ html,body{{margin:0}} p{{margin:0;position:absolute}} .r{{font-size:1.0em}}
 </style></head><body><div style="position:relative;width:1080px;height:1350px;overflow:hidden;background:{fond};font-family:BS;color:{CLAIR}">{c}</div></body></html>'''
 ap = argparse.ArgumentParser()
 ap.add_argument('--pos', default='center')
+ap.add_argument('--publication', default='', help='date de publication AAAA-MM-JJ, pour calculer « il y a N ans »')
+ap.add_argument('--ilya', default='')
+ap.add_argument('--annee-affiche', dest='annee_affiche', default='')
 for o in ['categorie', 'date', 'annee', 'lieu', 'titre', 'texte', 'image', 'credit', 'sortie']: ap.add_argument('--'+o, default='')
 ap.add_argument('--planche', action='store_true')
 ap.add_argument('--police', default='stencil', choices=list(POLICES))
