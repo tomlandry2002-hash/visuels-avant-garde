@@ -1,0 +1,167 @@
+{
+ "sortie": "/root/w/s01/sortie",
+ "source": "/root/w/s01/src.mp4",
+ "morceaux": [
+  [
+   0,
+   11.92,
+   656
+  ],
+  [
+   11.92,
+   15.16,
+   656
+  ],
+  [
+   15.16,
+   39.8,
+   656
+  ]
+ ],
+ "sous_titres": [
+  [
+   0.02,
+   2.12,
+   [
+    "Laissez Cuba **tranquille**."
+   ]
+  ],
+  [
+   2.16,
+   5.72,
+   [
+    "On a le droit de continuer",
+    "notre nation,"
+   ]
+  ],
+  [
+   5.72,
+   7.6,
+   [
+    "de choisir notre destin."
+   ]
+  ],
+  [
+   7.75,
+   10.05,
+   [
+    "C’est au citoyen cubain,",
+    "au peuple cubain,"
+   ]
+  ],
+  [
+   10.05,
+   11.9,
+   [
+    "de choisir son destin."
+   ]
+  ],
+  [
+   11.94,
+   15.1,
+   [
+    "La liberté de Cuba",
+    "a coûté **très cher**."
+   ]
+  ],
+  [
+   15.18,
+   18.35,
+   [
+    "On voudrait continuer",
+    "à vivre tranquilles."
+   ]
+  ],
+  [
+   18.42,
+   20.9,
+   [
+    "On a le droit",
+    "à nous développer."
+   ]
+  ],
+  [
+   20.95,
+   23.15,
+   [
+    "On a le droit de choisir",
+    "notre destin,"
+   ]
+  ],
+  [
+   23.15,
+   24.5,
+   [
+    "comme on vient de dire."
+   ]
+  ],
+  [
+   24.72,
+   27.62,
+   [
+    "On a le droit d’être",
+    "à l’école tranquilles,"
+   ]
+  ],
+  [
+   27.62,
+   29.85,
+   [
+    "d’avoir de la lumière",
+    "dans les **hôpitaux**,"
+   ]
+  ],
+  [
+   29.9,
+   32.8,
+   [
+    "d’avoir pas de coupures",
+    "d’électricité."
+   ]
+  ],
+  [
+   32.86,
+   35.38,
+   [
+    "On a le droit",
+    "à vivre **normalement**,"
+   ]
+  ],
+  [
+   35.38,
+   37.2,
+   [
+    "comme le fait",
+    "le reste du monde."
+   ]
+  ],
+  [
+   37.45,
+   39.78,
+   [
+    "On voudrait bien",
+    "pouvoir continuer."
+   ]
+  ]
+ ],
+ "contexte": "L’ambassadrice de Cuba en France<br><b>invitée de BFMTV, le 26 décembre</b>",
+ "nom": "Yurielkys Sarduy Martínez",
+ "qualite": "Ambassadrice de Cuba",
+ "t_nom": [
+  0.6,
+  5.5
+ ],
+ "fin_texte": "L’actualité internationale<br>à lire sur",
+ "fin_titre": "lavantgarde.fr",
+ "duree_fin": 3,
+ "miniature": {
+  "source": "/root/w/s01/portrait.jpg",
+  "bandeau": "Cuba",
+  "logo": "/root/w/logos/agplus-blanc.png",
+  "lignes": [
+   "« Laissez Cuba",
+   "**tranquille** »"
+  ],
+  "pied": "Ambassadrice de Cuba en France"
+ }
+}

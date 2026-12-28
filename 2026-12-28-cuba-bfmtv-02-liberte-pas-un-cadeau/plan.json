@@ -1,0 +1,133 @@
+{
+ "sortie": "/root/w/s02/sortie",
+ "source": "/root/w/s02/src.mp4",
+ "morceaux": [
+  [
+   0,
+   30.16,
+   656
+  ]
+ ],
+ "sous_titres": [
+  [
+   0.05,
+   3.4,
+   [
+    "La révolution,",
+    "la **liberté** de Cuba"
+   ]
+  ],
+  [
+   3.5,
+   6.2,
+   [
+    "n’était pas donnée",
+    "comme cadeau."
+   ]
+  ],
+  [
+   6.6,
+   8.4,
+   [
+    "On s’est battus",
+    "des **siècles**."
+   ]
+  ],
+  [
+   8.6,
+   11.2,
+   [
+    "Ça a coûté des vies,",
+    "des générations."
+   ]
+  ],
+  [
+   11.4,
+   13.4,
+   [
+    "On s’est battus",
+    "pendant des siècles"
+   ]
+  ],
+  [
+   13.7,
+   15.8,
+   [
+    "pour avoir",
+    "notre indépendance,"
+   ]
+  ],
+  [
+   15.85,
+   17.8,
+   [
+    "pour avoir",
+    "notre souveraineté."
+   ]
+  ],
+  [
+   17.9,
+   19.5,
+   [
+    "C’est la **ligne rouge**."
+   ]
+  ],
+  [
+   19.85,
+   21.1,
+   [
+    "On va les garder."
+   ]
+  ],
+  [
+   21.28,
+   25.4,
+   [
+    "On va avoir le droit",
+    "de légitime défense"
+   ]
+  ],
+  [
+   25.8,
+   27.3,
+   [
+    "et on va les préserver."
+   ]
+  ],
+  [
+   27.35,
+   28.65,
+   [
+    "Vous pouvez être sûrs,"
+   ]
+  ],
+  [
+   28.65,
+   30.14,
+   [
+    "ce sera un **long combat**."
+   ]
+  ]
+ ],
+ "contexte": "L’ambassadrice de Cuba en France<br><b>invitée de BFMTV, le 26 décembre</b>",
+ "nom": "Yurielkys Sarduy Martínez",
+ "qualite": "Ambassadrice de Cuba",
+ "t_nom": [
+  0.6,
+  5.5
+ ],
+ "fin_texte": "L’actualité internationale<br>à lire sur",
+ "fin_titre": "lavantgarde.fr",
+ "duree_fin": 3,
+ "miniature": {
+  "source": "/root/w/s02/portrait.jpg",
+  "bandeau": "Cuba",
+  "logo": "/root/w/logos/agplus-blanc.png",
+  "lignes": [
+   "Une liberté",
+   "jamais donnée",
+   "**en cadeau**"
+  ],
+  "pied": "Ambassadrice de Cuba en France"
+ }
+}

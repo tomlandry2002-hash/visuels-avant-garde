@@ -1,0 +1,137 @@
+{
+ "sortie": "/root/w/s04/sortie",
+ "source": "/root/w/s04/src.mp4",
+ "morceaux": [
+  [
+   0,
+   19.4,
+   656
+  ],
+  [
+   19.4,
+   28.24,
+   656
+  ]
+ ],
+ "sous_titres": [
+  [
+   0.04,
+   2.24,
+   [
+    "On a un contexte",
+    "**extrême**"
+   ]
+  ],
+  [
+   2.24,
+   4.14,
+   [
+    "depuis le 29 janvier,"
+   ]
+  ],
+  [
+   4.14,
+   5.58,
+   [
+    "avec les premières",
+    "ordonnances,"
+   ]
+  ],
+  [
+   5.58,
+   8.14,
+   [
+    "en disant que Cuba,",
+    "c’est une **menace**"
+   ]
+  ],
+  [
+   8.19,
+   9.69,
+   [
+    "contre la sécurité nationale"
+   ]
+  ],
+  [
+   9.69,
+   12.04,
+   [
+    "et la politique extérieure",
+    "des États-Unis."
+   ]
+  ],
+  [
+   12.29,
+   15.19,
+   [
+    "Évidemment,",
+    "rien à voir avec ça."
+   ]
+  ],
+  [
+   15.24,
+   16.76,
+   [
+    "La menace,",
+    "c’est le **blocus**."
+   ]
+  ],
+  [
+   16.76,
+   19.38,
+   [
+    "La menace,",
+    "c’est le siège énergétique."
+   ]
+  ],
+  [
+   19.42,
+   22.08,
+   [
+    "Même en ce contexte",
+    "de pression, de menace,"
+   ]
+  ],
+  [
+   22.48,
+   24.98,
+   [
+    "d’agression multisectorielle,"
+   ]
+  ],
+  [
+   25.13,
+   26.98,
+   [
+    "on est un pays **organisé**."
+   ]
+  ],
+  [
+   27.04,
+   28.18,
+   [
+    "On fera face."
+   ]
+  ]
+ ],
+ "contexte": "L’ambassadrice de Cuba en France<br><b>invitée de BFMTV, le 26 décembre</b>",
+ "nom": "Yurielkys Sarduy Martínez",
+ "qualite": "Ambassadrice de Cuba",
+ "t_nom": [
+  0.6,
+  5.5
+ ],
+ "fin_texte": "L’actualité internationale<br>à lire sur",
+ "fin_titre": "lavantgarde.fr",
+ "duree_fin": 3,
+ "miniature": {
+  "source": "/root/w/s04/portrait.jpg",
+  "bandeau": "Cuba",
+  "logo": "/root/w/logos/agplus-blanc.png",
+  "lignes": [
+   "« La menace,",
+   "c’est **le blocus** »"
+  ],
+  "pied": "Ambassadrice de Cuba en France"
+ }
+}

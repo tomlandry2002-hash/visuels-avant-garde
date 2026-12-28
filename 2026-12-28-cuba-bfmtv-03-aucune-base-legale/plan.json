@@ -1,0 +1,157 @@
+{
+ "sortie": "/root/w/s03/sortie",
+ "source": "/root/w/s03/src.mp4",
+ "morceaux": [
+  [
+   0,
+   17.16,
+   656
+  ],
+  [
+   17.16,
+   36.16,
+   656
+  ]
+ ],
+ "sous_titres": [
+  [
+   0.05,
+   3.0,
+   [
+    "Il n’y a aucune",
+    "**base légale**"
+   ]
+  ],
+  [
+   3.02,
+   5.9,
+   [
+    "pour une agression",
+    "à Cuba."
+   ]
+  ],
+  [
+   6.18,
+   8.58,
+   [
+    "Il n’y a aucun prétexte"
+   ]
+  ],
+  [
+   8.58,
+   11.75,
+   [
+    "pour avoir une agression",
+    "des États-Unis"
+   ]
+  ],
+  [
+   11.75,
+   13.28,
+   [
+    "contre Cuba."
+   ]
+  ],
+  [
+   13.38,
+   15.45,
+   [
+    "Ça serait un **crime**,"
+   ]
+  ],
+  [
+   15.45,
+   17.14,
+   [
+    "un crime humanitaire."
+   ]
+  ],
+  [
+   17.2,
+   19.45,
+   [
+    "Et on doit s’opposer,"
+   ]
+  ],
+  [
+   19.45,
+   21.7,
+   [
+    "évidemment,",
+    "à cette agression."
+   ]
+  ],
+  [
+   21.73,
+   24.1,
+   [
+    "Il ne faut pas légitimer,"
+   ]
+  ],
+  [
+   24.13,
+   26.05,
+   [
+    "il ne faut pas **normaliser**"
+   ]
+  ],
+  [
+   26.05,
+   28.48,
+   [
+    "la possibilité",
+    "d’une agression"
+   ]
+  ],
+  [
+   28.48,
+   30.24,
+   [
+    "dans les médias,"
+   ]
+  ],
+  [
+   30.24,
+   32.36,
+   [
+    "dans les contextes",
+    "internationaux."
+   ]
+  ],
+  [
+   32.4,
+   34.93,
+   [
+    "C’est le plus **dangereux**"
+   ]
+  ],
+  [
+   34.93,
+   36.14,
+   [
+    "qu’on pourrait y avoir."
+   ]
+  ]
+ ],
+ "contexte": "L’ambassadrice de Cuba en France<br><b>invitée de BFMTV, le 26 décembre</b>",
+ "nom": "Yurielkys Sarduy Martínez",
+ "qualite": "Ambassadrice de Cuba",
+ "t_nom": [
+  2.3,
+  7.0
+ ],
+ "fin_texte": "L’actualité internationale<br>à lire sur",
+ "fin_titre": "lavantgarde.fr",
+ "duree_fin": 3,
+ "miniature": {
+  "source": "/root/w/s03/portrait.jpg",
+  "bandeau": "Cuba",
+  "logo": "/root/w/logos/agplus-blanc.png",
+  "lignes": [
+   "Attaquer Cuba,",
+   "**aucune base**",
+   "**légale**"
+  ],
+  "pied": "Ambassadrice de Cuba en France"
+ }
+}

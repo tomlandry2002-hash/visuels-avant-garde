@@ -1,0 +1,110 @@
+{
+ "sortie": "/root/w/s06/sortie",
+ "source": "/root/w/s06/src.mp4",
+ "morceaux": [
+  [
+   0,
+   22.44,
+   656
+  ]
+ ],
+ "sous_titres": [
+  [
+   0.04,
+   0.84,
+   [
+    "Évidemment,"
+   ]
+  ],
+  [
+   0.84,
+   2.46,
+   [
+    "dans ces **négociations**,"
+   ]
+  ],
+  [
+   2.46,
+   5.24,
+   [
+    "dans ces échanges,",
+    "dans ces conversations,"
+   ]
+  ],
+  [
+   5.82,
+   8.14,
+   [
+    "évidemment,",
+    "il n’y aura pas de point"
+   ]
+  ],
+  [
+   8.14,
+   9.57,
+   [
+    "de négociation"
+   ]
+  ],
+  [
+   9.57,
+   12.19,
+   [
+    "sur le **système politique**",
+    "cubain."
+   ]
+  ],
+  [
+   12.34,
+   14.62,
+   [
+    "Pas sur le système politique",
+    "cubain,"
+   ]
+  ],
+  [
+   14.62,
+   16.89,
+   [
+    "pas sur le système politique",
+    "des États-Unis."
+   ]
+  ],
+  [
+   17.09,
+   20.64,
+   [
+    "C’est évidemment une affaire",
+    "**d’ordre interne**"
+   ]
+  ],
+  [
+   20.74,
+   22.42,
+   [
+    "qui n’a pas de négociation."
+   ]
+  ]
+ ],
+ "contexte": "L’ambassadrice de Cuba en France<br><b>invitée de BFMTV, le 26 décembre</b>",
+ "nom": "Yurielkys Sarduy Martínez",
+ "qualite": "Ambassadrice de Cuba",
+ "t_nom": [
+  0.6,
+  5.5
+ ],
+ "fin_texte": "L’actualité internationale<br>à lire sur",
+ "fin_titre": "lavantgarde.fr",
+ "duree_fin": 3,
+ "miniature": {
+  "source": "/root/w/s06/portrait.jpg",
+  "bandeau": "Cuba",
+  "logo": "/root/w/logos/agplus-blanc.png",
+  "lignes": [
+   "Notre système",
+   "politique **ne se**",
+   "**négocie pas**"
+  ],
+  "pied": "Ambassadrice de Cuba en France"
+ }
+}
