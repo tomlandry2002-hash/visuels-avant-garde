@@ -1,0 +1,66 @@
+{
+ "source": "/home/claude/castro/rush.mp4",
+ "sortie": "/home/claude/castro/out",
+ "archive": true,
+ "credit": "Images : « L'autre Castro », Didier Malchaire",
+ "noms_propres": [
+  "Raúl Castro",
+  "Fidel Castro",
+  "Batista",
+  "le Che",
+  "guérilleros",
+  "Sierra Maestra",
+  "Granma",
+  "maccarthysme"
+ ],
+ "reels": [
+  {
+   "id": "01-mafia",
+   "accroche": [
+    "QUAND CUBA APPARTENAIT",
+    "À LA *MAFIA*"
+   ],
+   "passages": [
+    [
+     427.45,
+     456.0
+    ]
+   ],
+   "corrections": [
+    [
+     432.6,
+     "d'état",
+     "d'État."
+    ],
+    [
+     435.9,
+     "américains",
+     "Américains"
+    ],
+    [
+     449.9,
+     "maccartysme",
+     "maccarthysme."
+    ],
+    [
+     455.3,
+     "libération",
+     "libération."
+    ]
+   ],
+   "illustrations": [
+    [
+     427,
+     430.4,
+     423.0,
+     [
+      0,
+      0,
+      1280,
+      620
+     ]
+    ]
+   ]
+  }
+ ]
+}

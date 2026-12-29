@@ -1,12 +1,13 @@
-# Reels Roussel
+# Reels du compte Canon (Roussel, archives, porte-paroles)
 
-Chaîne de montage des reels tirés des émissions de Fabien Roussel (compte Instagram de l'espace Publer C).
+**Depuis le 29 décembre 2026, un seul outil : `reel.py`** (mode d'emploi en tête du fichier), et un seul fichier `serie.json` par émission.
 
-- `plans.py extrait.mp4 planche.jpg` : découpe l'extrait en plans (seuil de scène 0,1) et repère les visages ; planche annotée.
-- `mots.py transcription.jsonl début fin` : mots horodatés d'un passage, pour placer les coupes et les corrections.
-- `ajuster.py plan.json` : recentre chaque morceau sur le visage le plus proche du cx prévu, au-dessus des bandeaux et hors du logo.
-- `monter.py plan.json` : monte le reel (charte validée le 26 novembre 2026). Il allonge seul les coupes pour ne jamais couper un mot, et réencode sous 20 Mo (limite jsDelivr).
-- `controle.py prefixe dossier1 dossier2 …` : assemble les planches de contrôle, 5 reels par image.
-- `journal-horaires.md` : une ligne par reel programmé, et les analyses d'horaires.
+- `reel.py soustitres x.json3 texte.txt` : sous-titres YouTube en texte compact, pour choisir les extraits.
+- `reel.py mots serie.json` : transcription précise (large-v3-turbo) des seuls passages retenus.
+- `reel.py monter serie.json [id]` : montage et contrôle automatique (`OK` ou `À REVOIR` avec les instants fautifs).
+- `reel.py planches serie.json ctl.jpg` : planches de contrôle, 3 reels par image.
 
-Modèle de plan : `exemple-sans-papiers.json`. Dépendances : ffmpeg, Pillow, opencv-python-headless (`haar.xml` fourni).
+Modèle : `exemple-serie.json`. Journal des publications : `journal-horaires.md`.
+Dépendances : ffmpeg, Pillow, opencv-python-headless, faster-whisper ; `yunet.onnx` (détection de visages, OpenCV Zoo) et `polices/` fournis.
+
+Anciens outils, gardés pour rejouer les anciens `plan.json` : `monter.py`, `ajuster.py`, `plans.py`, `mots.py`, `controle.py`, `haar.xml`.

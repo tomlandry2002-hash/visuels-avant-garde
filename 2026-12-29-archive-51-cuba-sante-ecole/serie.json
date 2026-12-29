@@ -1,0 +1,112 @@
+{
+ "source": "/home/claude/castro/rush.mp4",
+ "sortie": "/home/claude/castro/out",
+ "archive": true,
+ "credit": "Images : « L'autre Castro », Didier Malchaire",
+ "noms_propres": [
+  "Raúl Castro",
+  "Fidel Castro",
+  "Batista",
+  "le Che",
+  "guérilleros",
+  "Sierra Maestra",
+  "Granma",
+  "maccarthysme"
+ ],
+ "reels": [
+  {
+   "id": "06-sante",
+   "accroche": [
+    "ÉCOLE, FAC, HÔPITAL",
+    "À CUBA, *C'EST GRATUIT*"
+   ],
+   "zone": [
+    0,
+    0,
+    1280,
+    620
+   ],
+   "passages": [
+    [
+     2853.2,
+     2862.0,
+     {
+      "langue": "es"
+     }
+    ],
+    [
+     2867.75,
+     2897.9,
+     {
+      "langue": "es"
+     }
+    ]
+   ],
+   "noms": [
+    [
+     2854.0,
+     2859.0,
+     "Nikolaï Leonov",
+     "Ex-officier du KGB, ami de Raúl Castro"
+    ]
+   ],
+   "traduction": [
+    [
+     2853.2,
+     2856.4,
+     "Le système éducatif,"
+    ],
+    [
+     2856.4,
+     2859.3,
+     "le système de santé publique,"
+    ],
+    [
+     2859.3,
+     2862.1,
+     "ça se passe de commentaires."
+    ],
+    [
+     2867.7,
+     2871.7,
+     "Fidel le disait, Raúl l'a souvent répété :"
+    ],
+    [
+     2871.7,
+     2875.5,
+     "la révolution cubaine maintient gratuit"
+    ],
+    [
+     2875.5,
+     2878.3,
+     "tout le système éducatif"
+    ],
+    [
+     2878.3,
+     2881.7,
+     "de l'école à l'université"
+    ],
+    [
+     2881.7,
+     2886.2,
+     "et gratuits tous les soins"
+    ],
+    [
+     2886.2,
+     2889.9,
+     "du plus insignifiant"
+    ],
+    [
+     2889.9,
+     2892.6,
+     "jusqu'aux opérations du cœur."
+    ],
+    [
+     2892.6,
+     2898.0,
+     "Un avantage social immense pour le peuple."
+    ]
+   ]
+  }
+ ]
+}

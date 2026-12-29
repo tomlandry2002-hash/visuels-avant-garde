@@ -1,0 +1,620 @@
+{
+ "source": "/home/claude/castro/rush.mp4",
+ "sortie": "/home/claude/castro/out",
+ "archive": true,
+ "credit": "Images : « L'autre Castro », Didier Malchaire",
+ "noms_propres": [
+  "Raúl Castro",
+  "Fidel Castro",
+  "Batista",
+  "le Che",
+  "guérilleros",
+  "Sierra Maestra",
+  "Granma",
+  "maccarthysme"
+ ],
+ "reels": [
+  {
+   "id": "01-mafia",
+   "accroche": [
+    "QUAND CUBA APPARTENAIT",
+    "À LA *MAFIA*"
+   ],
+   "passages": [
+    [
+     427.45,
+     456.0
+    ]
+   ],
+   "corrections": [
+    [
+     432.6,
+     "d'état",
+     "d'État."
+    ],
+    [
+     435.9,
+     "américains",
+     "Américains"
+    ],
+    [
+     449.9,
+     "maccartysme",
+     "maccarthysme."
+    ],
+    [
+     455.3,
+     "libération",
+     "libération."
+    ]
+   ],
+   "illustrations": [
+    [
+     427,
+     430.4,
+     423.0,
+     [
+      0,
+      0,
+      1280,
+      620
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "02-granma",
+   "accroche": [
+    "82 SUR UN VIEUX YACHT",
+    "CONTRE *UNE DICTATURE*"
+   ],
+   "passages": [
+    [
+     1048.4,
+     1077.0
+    ]
+   ],
+   "corrections": [
+    [
+     1069.0,
+     "guerrieros",
+     "guérilleros"
+    ],
+    [
+     1076.2,
+     "Loche",
+     "le Che."
+    ],
+    [
+     1067.2,
+     "trahis",
+     "trahis ?"
+    ],
+    [
+     1067.6,
+     "?",
+     ""
+    ]
+   ],
+   "illustrations": [
+    [
+     1048.0,
+     1051.2,
+     1152.2,
+     [
+      0,
+      0,
+      1280,
+      620
+     ]
+    ],
+    [
+     1051.2,
+     1054.6,
+     1147.6,
+     [
+      0,
+      0,
+      1280,
+      620
+     ]
+    ],
+    [
+     1068.4,
+     1077.2,
+     1159.6,
+     [
+      0,
+      0,
+      1280,
+      620
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "03-cochons",
+   "accroche": [
+    "QUAND CUBA A HUMILIÉ",
+    "*LES ÉTATS-UNIS*"
+   ],
+   "passages": [
+    [
+     1712.0,
+     1725.4
+    ],
+    [
+     1747.0,
+     1763.2,
+     {
+      "langue": "en",
+      "zone": [
+       0,
+       0,
+       1280,
+       620
+      ]
+     }
+    ]
+   ],
+   "noms": [
+    [
+     1751.6,
+     1757.5,
+     "Brian Latell",
+     "Ex-analyste de la CIA"
+    ]
+   ],
+   "traduction": [
+    [
+     1747.0,
+     1751.7,
+     "Une expérience terrible, humiliante pour le président Kennedy"
+    ],
+    [
+     1751.7,
+     1755.7,
+     "comme pour tout président américain"
+    ],
+    [
+     1755.7,
+     1758.6,
+     "vaincu par un petit pays du tiers-monde"
+    ],
+    [
+     1758.6,
+     1761.6,
+     "par un dictateur barbu."
+    ],
+    [
+     1761.6,
+     1763.3,
+     "Kennedy était furieux."
+    ]
+   ],
+   "corrections": [
+    [
+     1720.3,
+     "1500",
+     "1 500"
+    ]
+   ],
+   "illustrations": [
+    [
+     1711.0,
+     1717.0,
+     1736.0,
+     [
+      0,
+      0,
+      1280,
+      620
+     ]
+    ],
+    [
+     1719.6,
+     1726.2,
+     1741.2,
+     [
+      0,
+      0,
+      1280,
+      620
+     ]
+    ]
+   ],
+   "cadres": [
+    [
+     1716.5,
+     1720,
+     400,
+     330,
+     560
+    ]
+   ]
+  },
+  {
+   "id": "04-nationaliser",
+   "accroche": [
+    "LE JOUR OÙ FIDEL A TOUT",
+    "*NATIONALISÉ*"
+   ],
+   "passages": [
+    [
+     1595.6,
+     1603.2
+    ],
+    [
+     1621.4,
+     1628.0,
+     {
+      "langue": "es",
+      "exact": true,
+      "zone": [
+       0,
+       0,
+       1280,
+       620
+      ]
+     }
+    ],
+    [
+     1636.6,
+     1645.4,
+     {
+      "langue": "es",
+      "exact": true,
+      "zone": [
+       0,
+       0,
+       1280,
+       620
+      ]
+     }
+    ],
+    [
+     1649.6,
+     1656.45,
+     {
+      "langue": "es",
+      "exact": true,
+      "zone": [
+       0,
+       0,
+       1280,
+       620
+      ]
+     }
+    ]
+   ],
+   "corrections": [
+    [
+     1602.7,
+     "Cuba",
+     "Cuba."
+    ]
+   ],
+   "noms": [
+    [
+     1622.0,
+     1626.5,
+     "Fidel Castro",
+     "La Havane, août 1960"
+    ],
+    [
+     1637.0,
+     1641.5,
+     "Raúl Castro",
+     "Il prend le relais au micro"
+    ]
+   ],
+   "traduction": [
+    [
+     1621.8,
+     1628.0,
+     "Dans leur désir de tout contrôler…"
+    ],
+    [
+     1636.8,
+     1639.8,
+     "Il a perdu la voix pour un moment"
+    ],
+    [
+     1639.8,
+     1643.6,
+     "mais il est là, et il sera là !"
+    ],
+    [
+     1650.7,
+     1654.0,
+     "« Compagnie cubaine d'électricité ! »"
+    ],
+    [
+     1654.0,
+     1656.45,
+     "« Compagnie cubaine de téléphone ! »"
+    ]
+   ],
+   "cadres": [
+    [
+     1621,
+     1628.1,
+     985,
+     300,
+     580
+    ],
+    [
+     1636.5,
+     1645.5,
+     760,
+     310,
+     580
+    ]
+   ]
+  },
+  {
+   "id": "05-optimiste",
+   "accroche": [
+    "CE QUE RAÚL CASTRO DISAIT",
+    "AUX *PESSIMISTES*"
+   ],
+   "zone": [
+    0,
+    0,
+    1280,
+    620
+   ],
+   "passages": [
+    [
+     2618.6,
+     2655.2,
+     {
+      "langue": "es"
+     }
+    ]
+   ],
+   "noms": [
+    [
+     2619.2,
+     2621.6,
+     "Nikolaï Leonov",
+     "Ex-officier du KGB, ami de Raúl Castro"
+    ],
+    [
+     2650.0,
+     2653.6,
+     "Nikolaï Leonov",
+     "Ex-officier du KGB, ami de Raúl Castro"
+    ]
+   ],
+   "traduction": [
+    [
+     2618.6,
+     2620.5,
+     "J'ai dit à Raúl :"
+    ],
+    [
+     2620.5,
+     2627.2,
+     "« Mon ami, comment peut-on voir un tel désastre dans ce pays ? »"
+    ],
+    [
+     2627.2,
+     2629.5,
+     "« Je n'accepterai plus aucune invitation »"
+    ],
+    [
+     2629.5,
+     2633.7,
+     "« la nourriture ne passe plus »"
+    ],
+    [
+     2633.7,
+     2635.1,
+     "Il me répond :"
+    ],
+    [
+     2635.1,
+     2639.3,
+     "« Si tu perds la foi en notre victoire finale »"
+    ],
+    [
+     2639.3,
+     2640.5,
+     "« ne viens plus. »"
+    ],
+    [
+     2640.5,
+     2643.95,
+     "« Mais si tu ne l'as pas perdue, reviens. »"
+    ],
+    [
+     2643.95,
+     2646.2,
+     "« Tu verras que nous vaincrons. »"
+    ],
+    [
+     2646.2,
+     2651.0,
+     "« Un révolutionnaire ne peut pas cesser d'être optimiste. »"
+    ],
+    [
+     2651.0,
+     2655.6,
+     "« Le pessimiste finit comme a fini l'Union soviétique. »"
+    ]
+   ]
+  },
+  {
+   "id": "06-sante",
+   "accroche": [
+    "ÉCOLE, FAC, HÔPITAL",
+    "À CUBA, *C'EST GRATUIT*"
+   ],
+   "zone": [
+    0,
+    0,
+    1280,
+    620
+   ],
+   "passages": [
+    [
+     2853.2,
+     2862.0,
+     {
+      "langue": "es"
+     }
+    ],
+    [
+     2867.75,
+     2897.9,
+     {
+      "langue": "es"
+     }
+    ]
+   ],
+   "noms": [
+    [
+     2854.0,
+     2859.0,
+     "Nikolaï Leonov",
+     "Ex-officier du KGB, ami de Raúl Castro"
+    ]
+   ],
+   "traduction": [
+    [
+     2853.2,
+     2856.4,
+     "Le système éducatif,"
+    ],
+    [
+     2856.4,
+     2859.3,
+     "le système de santé publique,"
+    ],
+    [
+     2859.3,
+     2862.1,
+     "ça se passe de commentaires."
+    ],
+    [
+     2867.7,
+     2871.7,
+     "Fidel le disait, Raúl l'a souvent répété :"
+    ],
+    [
+     2871.7,
+     2875.5,
+     "la révolution cubaine maintient gratuit"
+    ],
+    [
+     2875.5,
+     2878.3,
+     "tout le système éducatif"
+    ],
+    [
+     2878.3,
+     2881.7,
+     "de l'école à l'université"
+    ],
+    [
+     2881.7,
+     2886.2,
+     "et gratuits tous les soins"
+    ],
+    [
+     2886.2,
+     2889.9,
+     "du plus insignifiant"
+    ],
+    [
+     2889.9,
+     2892.6,
+     "jusqu'aux opérations du cœur."
+    ],
+    [
+     2892.6,
+     2898.0,
+     "Un avantage social immense pour le peuple."
+    ]
+   ]
+  },
+  {
+   "id": "07-vilma",
+   "accroche": [
+    "ELLE PASSE DU MIT À",
+    "*LA GUÉRILLA*"
+   ],
+   "passages": [
+    [
+     1246.3,
+     1281.0
+    ]
+   ],
+   "noms": [
+    [
+     1250.5,
+     1255,
+     "Vilma Espín",
+     "Ingénieure, guérillera"
+    ]
+   ],
+   "illustrations": [
+    [
+     1245.9,
+     1248.7,
+     1366.65,
+     [
+      0,
+      0,
+      1280,
+      620
+     ]
+    ],
+    [
+     1248.7,
+     1250.4,
+     1252.0
+    ]
+   ],
+   "corrections": [
+    [
+     1249.9,
+     "Espin",
+     "Espín"
+    ],
+    [
+     1267.5,
+     "gauche",
+     "gauche."
+    ],
+    [
+     1262.1,
+     "Etats-Unis",
+     "États-Unis,"
+    ],
+    [
+     1256.5,
+     "Batista",
+     "Batista."
+    ]
+   ],
+   "cadres": [
+    [
+     1366,
+     1371,
+     340,
+     310,
+     620
+    ],
+    [
+     1274.3,
+     1281.3,
+     640,
+     360,
+     720
+    ]
+   ]
+  }
+ ]
+}

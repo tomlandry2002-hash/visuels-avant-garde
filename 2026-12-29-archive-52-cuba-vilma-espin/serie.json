@@ -1,0 +1,95 @@
+{
+ "source": "/home/claude/castro/rush.mp4",
+ "sortie": "/home/claude/castro/out",
+ "archive": true,
+ "credit": "Images : « L'autre Castro », Didier Malchaire",
+ "noms_propres": [
+  "Raúl Castro",
+  "Fidel Castro",
+  "Batista",
+  "le Che",
+  "guérilleros",
+  "Sierra Maestra",
+  "Granma",
+  "maccarthysme"
+ ],
+ "reels": [
+  {
+   "id": "07-vilma",
+   "accroche": [
+    "ELLE PASSE DU MIT À",
+    "*LA GUÉRILLA*"
+   ],
+   "passages": [
+    [
+     1246.3,
+     1281.0
+    ]
+   ],
+   "noms": [
+    [
+     1250.5,
+     1255,
+     "Vilma Espín",
+     "Ingénieure, guérillera"
+    ]
+   ],
+   "illustrations": [
+    [
+     1245.9,
+     1248.7,
+     1366.65,
+     [
+      0,
+      0,
+      1280,
+      620
+     ]
+    ],
+    [
+     1248.7,
+     1250.4,
+     1252.0
+    ]
+   ],
+   "corrections": [
+    [
+     1249.9,
+     "Espin",
+     "Espín"
+    ],
+    [
+     1267.5,
+     "gauche",
+     "gauche."
+    ],
+    [
+     1262.1,
+     "Etats-Unis",
+     "États-Unis,"
+    ],
+    [
+     1256.5,
+     "Batista",
+     "Batista."
+    ]
+   ],
+   "cadres": [
+    [
+     1366,
+     1371,
+     340,
+     310,
+     620
+    ],
+    [
+     1274.3,
+     1281.3,
+     640,
+     360,
+     720
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "source": "/home/claude/castro/rush.mp4",
+ "sortie": "/home/claude/castro/out",
+ "archive": true,
+ "credit": "Images : « L'autre Castro », Didier Malchaire",
+ "noms_propres": [
+  "Raúl Castro",
+  "Fidel Castro",
+  "Batista",
+  "le Che",
+  "guérilleros",
+  "Sierra Maestra",
+  "Granma",
+  "maccarthysme"
+ ],
+ "reels": [
+  {
+   "id": "02-granma",
+   "accroche": [
+    "82 SUR UN VIEUX YACHT",
+    "CONTRE *UNE DICTATURE*"
+   ],
+   "passages": [
+    [
+     1048.4,
+     1077.0
+    ]
+   ],
+   "corrections": [
+    [
+     1069.0,
+     "guerrieros",
+     "guérilleros"
+    ],
+    [
+     1076.2,
+     "Loche",
+     "le Che."
+    ],
+    [
+     1067.2,
+     "trahis",
+     "trahis ?"
+    ],
+    [
+     1067.6,
+     "?",
+     ""
+    ]
+   ],
+   "illustrations": [
+    [
+     1048.0,
+     1051.2,
+     1152.2,
+     [
+      0,
+      0,
+      1280,
+      620
+     ]
+    ],
+    [
+     1051.2,
+     1054.6,
+     1147.6,
+     [
+      0,
+      0,
+      1280,
+      620
+     ]
+    ],
+    [
+     1068.4,
+     1077.2,
+     1159.6,
+     [
+      0,
+      0,
+      1280,
+      620
+     ]
+    ]
+   ]
+  }
+ ]
+}

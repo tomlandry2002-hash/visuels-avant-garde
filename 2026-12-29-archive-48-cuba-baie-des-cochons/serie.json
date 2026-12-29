@@ -1,0 +1,119 @@
+{
+ "source": "/home/claude/castro/rush.mp4",
+ "sortie": "/home/claude/castro/out",
+ "archive": true,
+ "credit": "Images : « L'autre Castro », Didier Malchaire",
+ "noms_propres": [
+  "Raúl Castro",
+  "Fidel Castro",
+  "Batista",
+  "le Che",
+  "guérilleros",
+  "Sierra Maestra",
+  "Granma",
+  "maccarthysme"
+ ],
+ "reels": [
+  {
+   "id": "03-cochons",
+   "accroche": [
+    "QUAND CUBA A HUMILIÉ",
+    "*LES ÉTATS-UNIS*"
+   ],
+   "passages": [
+    [
+     1712.0,
+     1725.4
+    ],
+    [
+     1747.0,
+     1763.2,
+     {
+      "langue": "en",
+      "zone": [
+       0,
+       0,
+       1280,
+       620
+      ]
+     }
+    ]
+   ],
+   "noms": [
+    [
+     1751.6,
+     1757.5,
+     "Brian Latell",
+     "Ex-analyste de la CIA"
+    ]
+   ],
+   "traduction": [
+    [
+     1747.0,
+     1751.7,
+     "Une expérience terrible, humiliante pour le président Kennedy"
+    ],
+    [
+     1751.7,
+     1755.7,
+     "comme pour tout président américain"
+    ],
+    [
+     1755.7,
+     1758.6,
+     "vaincu par un petit pays du tiers-monde"
+    ],
+    [
+     1758.6,
+     1761.6,
+     "par un dictateur barbu."
+    ],
+    [
+     1761.6,
+     1763.3,
+     "Kennedy était furieux."
+    ]
+   ],
+   "corrections": [
+    [
+     1720.3,
+     "1500",
+     "1 500"
+    ]
+   ],
+   "illustrations": [
+    [
+     1711.0,
+     1717.0,
+     1736.0,
+     [
+      0,
+      0,
+      1280,
+      620
+     ]
+    ],
+    [
+     1719.6,
+     1726.2,
+     1741.2,
+     [
+      0,
+      0,
+      1280,
+      620
+     ]
+    ]
+   ],
+   "cadres": [
+    [
+     1716.5,
+     1720,
+     400,
+     330,
+     560
+    ]
+   ]
+  }
+ ]
+}

@@ -77,3 +77,12 @@ Remaniement du 27 novembre 2026 : file mélangée (alternance actualité / archi
 | 2026-12-17 | jeudi | 17:15 | « Des millions de morts » : Roussel répond sur l'URSS (TF1, 14/12) | 2026-12-14-roussel-01-urss |
 | 2026-12-18 | vendredi | 20:30 | SMIC à 1 700 € net face à un patron du ferroviaire (TF1, 14/12) | 2026-12-14-roussel-03-smic |
 | 2026-12-21 | lundi | 18:45 | Retraite à 60 ans : faire cotiser les dividendes (TF1, 14/12) | 2026-12-14-roussel-04-retraites |
+
+Documentaire « L'autre Castro » (Didier Malchaire, Aviva Films ; chaîne YouTube World View) : sept archives sur Cuba, une tous les deux jours à partir du 1er janvier (anniversaire de la révolution). Premiers reels montés avec `reel.py` (nouvelle mise en page).
+| 2027-01-01 | vendredi | 12:30 | Archive Cuba : Batista, les Américains et la mafia (68 ans de la révolution) | 2026-12-29-archive-46-cuba-batista-mafia |
+| 2027-01-03 | dimanche | 18:45 | Archive Cuba : la baie des Cochons, Kennedy humilié | 2026-12-29-archive-48-cuba-baie-des-cochons |
+| 2027-01-05 | mardi | 20:30 | Archive Cuba : école et santé gratuites | 2026-12-29-archive-51-cuba-sante-ecole |
+| 2027-01-07 | jeudi | 17:15 | Archive Cuba : le Granma, 82 contre une dictature | 2026-12-29-archive-47-cuba-granma |
+| 2027-01-09 | samedi | 12:30 | Archive Cuba : Vilma Espín, du MIT à la guérilla | 2026-12-29-archive-52-cuba-vilma-espin |
+| 2027-01-11 | lundi | 22:00 | Archive Cuba : Fidel nationalise, Raúl prend le micro (août 1960) | 2026-12-29-archive-49-cuba-nationalisations |
+| 2027-01-13 | mercredi | 18:45 | Archive Cuba : Raúl Castro et les pessimistes | 2026-12-29-archive-50-cuba-castro-pessimistes |

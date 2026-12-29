@@ -1,0 +1,137 @@
+{
+ "source": "/home/claude/castro/rush.mp4",
+ "sortie": "/home/claude/castro/out",
+ "archive": true,
+ "credit": "Images : « L'autre Castro », Didier Malchaire",
+ "noms_propres": [
+  "Raúl Castro",
+  "Fidel Castro",
+  "Batista",
+  "le Che",
+  "guérilleros",
+  "Sierra Maestra",
+  "Granma",
+  "maccarthysme"
+ ],
+ "reels": [
+  {
+   "id": "04-nationaliser",
+   "accroche": [
+    "LE JOUR OÙ FIDEL A TOUT",
+    "*NATIONALISÉ*"
+   ],
+   "passages": [
+    [
+     1595.6,
+     1603.2
+    ],
+    [
+     1621.4,
+     1628.0,
+     {
+      "langue": "es",
+      "exact": true,
+      "zone": [
+       0,
+       0,
+       1280,
+       620
+      ]
+     }
+    ],
+    [
+     1636.6,
+     1645.4,
+     {
+      "langue": "es",
+      "exact": true,
+      "zone": [
+       0,
+       0,
+       1280,
+       620
+      ]
+     }
+    ],
+    [
+     1649.6,
+     1656.45,
+     {
+      "langue": "es",
+      "exact": true,
+      "zone": [
+       0,
+       0,
+       1280,
+       620
+      ]
+     }
+    ]
+   ],
+   "corrections": [
+    [
+     1602.7,
+     "Cuba",
+     "Cuba."
+    ]
+   ],
+   "noms": [
+    [
+     1622.0,
+     1626.5,
+     "Fidel Castro",
+     "La Havane, août 1960"
+    ],
+    [
+     1637.0,
+     1641.5,
+     "Raúl Castro",
+     "Il prend le relais au micro"
+    ]
+   ],
+   "traduction": [
+    [
+     1621.8,
+     1628.0,
+     "Dans leur désir de tout contrôler…"
+    ],
+    [
+     1636.8,
+     1639.8,
+     "Il a perdu la voix pour un moment"
+    ],
+    [
+     1639.8,
+     1643.6,
+     "mais il est là, et il sera là !"
+    ],
+    [
+     1650.7,
+     1654.0,
+     "« Compagnie cubaine d'électricité ! »"
+    ],
+    [
+     1654.0,
+     1656.45,
+     "« Compagnie cubaine de téléphone ! »"
+    ]
+   ],
+   "cadres": [
+    [
+     1621,
+     1628.1,
+     985,
+     300,
+     580
+    ],
+    [
+     1636.5,
+     1645.5,
+     760,
+     310,
+     580
+    ]
+   ]
+  }
+ ]
+}

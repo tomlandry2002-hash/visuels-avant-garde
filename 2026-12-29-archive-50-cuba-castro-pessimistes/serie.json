@@ -1,0 +1,111 @@
+{
+ "source": "/home/claude/castro/rush.mp4",
+ "sortie": "/home/claude/castro/out",
+ "archive": true,
+ "credit": "Images : « L'autre Castro », Didier Malchaire",
+ "noms_propres": [
+  "Raúl Castro",
+  "Fidel Castro",
+  "Batista",
+  "le Che",
+  "guérilleros",
+  "Sierra Maestra",
+  "Granma",
+  "maccarthysme"
+ ],
+ "reels": [
+  {
+   "id": "05-optimiste",
+   "accroche": [
+    "CE QUE RAÚL CASTRO DISAIT",
+    "AUX *PESSIMISTES*"
+   ],
+   "zone": [
+    0,
+    0,
+    1280,
+    620
+   ],
+   "passages": [
+    [
+     2618.6,
+     2655.2,
+     {
+      "langue": "es"
+     }
+    ]
+   ],
+   "noms": [
+    [
+     2619.2,
+     2621.6,
+     "Nikolaï Leonov",
+     "Ex-officier du KGB, ami de Raúl Castro"
+    ],
+    [
+     2650.0,
+     2653.6,
+     "Nikolaï Leonov",
+     "Ex-officier du KGB, ami de Raúl Castro"
+    ]
+   ],
+   "traduction": [
+    [
+     2618.6,
+     2620.5,
+     "J'ai dit à Raúl :"
+    ],
+    [
+     2620.5,
+     2627.2,
+     "« Mon ami, comment peut-on voir un tel désastre dans ce pays ? »"
+    ],
+    [
+     2627.2,
+     2629.5,
+     "« Je n'accepterai plus aucune invitation »"
+    ],
+    [
+     2629.5,
+     2633.7,
+     "« la nourriture ne passe plus »"
+    ],
+    [
+     2633.7,
+     2635.1,
+     "Il me répond :"
+    ],
+    [
+     2635.1,
+     2639.3,
+     "« Si tu perds la foi en notre victoire finale »"
+    ],
+    [
+     2639.3,
+     2640.5,
+     "« ne viens plus. »"
+    ],
+    [
+     2640.5,
+     2643.95,
+     "« Mais si tu ne l'as pas perdue, reviens. »"
+    ],
+    [
+     2643.95,
+     2646.2,
+     "« Tu verras que nous vaincrons. »"
+    ],
+    [
+     2646.2,
+     2651.0,
+     "« Un révolutionnaire ne peut pas cesser d'être optimiste. »"
+    ],
+    [
+     2651.0,
+     2655.6,
+     "« Le pessimiste finit comme a fini l'Union soviétique. »"
+    ]
+   ]
+  }
+ ]
+}
